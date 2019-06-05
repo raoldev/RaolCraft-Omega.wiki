@@ -28,3 +28,5 @@ In this page you can find a list of all the blocks currently added by RaolCraft 
 * Tin Ore
 * Topaz Block
 * Topaz Ore
+* Zinc Block
+* Zinc Ore

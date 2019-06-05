@@ -11,6 +11,8 @@ In this page you can find a list of all the blocks currently added by RaolCraft 
 * Copper Block
 * Copper Ore
 * Depulverizing Smelter 
+* Essence Infiser
+* Gravestone
 * Lead Block
 * Lead Ore
 * Peridot Block 

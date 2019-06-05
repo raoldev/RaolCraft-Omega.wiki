@@ -4,6 +4,8 @@ In this page you can find a list of all the blocks currently added by RaolCraft 
 
 * Amber Block
 * Amber Ore
+* Amethyst Block
+* Amethyst Ore 
 * Bronze Block 
 * Clothes Machine 
 * Copper Block
@@ -11,6 +13,8 @@ In this page you can find a list of all the blocks currently added by RaolCraft 
 * Depulverizing Smelter 
 * Lead Block
 * Lead Ore
+* Peridot Block 
+* Peridot Ore 
 * Pulverizer 
 * Ruby Ore
 * Ruby Block
@@ -20,3 +24,5 @@ In this page you can find a list of all the blocks currently added by RaolCraft 
 * Silver Ore
 * Tin Block 
 * Tin Ore
+* Topaz Block
+* Topaz Ore

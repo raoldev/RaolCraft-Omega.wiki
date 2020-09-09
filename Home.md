@@ -9,3 +9,4 @@ Here's a guide on the basic progression of this mod:
 
 [The Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands)
 
+[The Water Depths Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Depths)

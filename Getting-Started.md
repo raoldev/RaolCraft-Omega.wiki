@@ -32,7 +32,7 @@ Here are the basic alloys:
 * **Brass** (1 copper dust + 1 zinc dust): it has very few uses right now. One of these uses is the Recycler.
 
  
-Now that you know some alloys you can finally create your first  and embark on your adventure to the Water Depths! 
+Now that you know some alloys you can finally create your first [Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands) and embark on your adventure to the Water Depths! 
  
 
 Remember when I said that the Pulverizer also turns Stone into Cobblestone (this isn't very useful), Cobblestone into Gravel and Gravel into Flint?

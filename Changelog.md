@@ -8,14 +8,18 @@ Here is a list of all the updates the mod had:
 
 Changelog
 
-+ = Added    - = Removed     ! = Fixed a bug    ~ = Changed   !! = Fixed a crash
+"+" = Added
+"-" = Removed
+"!" = Fixed a bug
+"~" = Changed
+"!!" = Fixed a crash
 
-Alpha
+**Alpha**
 Is this RaolCraft Alpha or Omega? XD
 
  
 
-1.0
+**1.0**
 RaolCraft Omega will be more focused on quality rather than quantity... But this doesn't mean that it won't include 500+ mod elements! There are already 150+ elements!
 +RaolCraft Omega Wiki
 It is WIP
@@ -72,7 +76,8 @@ Cooked from Rotten Flesh
 +Spectral Ingot, Spectral Dust, Spectral Sword, Fire Spectral Sword
 +OP Sword, Creative Toolkit, Creative Block Remover
 All these 3 items are only available in creative mode
-1.1 - Little Better Update
+***
+**1.1 - Little Better Update**
 Only a little update, but it makes raolcraft survival a lot better because of some changes
 +Ice Bricks
 +Hot Coal, Hot Coal Block
@@ -94,7 +99,9 @@ It can be made by charging (with a Charging Wand) a Hot Netherrack with Hot Bric
 +Lavic Bow
 +Silver Sword
 +Sugar Canes Block
-+Lots of recipes 1.3 - Water Update
++Lots of recipes
+***
+**1.3 - Water Update**
 
 +Water Dimension
 
@@ -119,7 +126,8 @@ It can be made by charging (with a Charging Wand) a Hot Netherrack with Hot Bric
 +Water Totem
 
 A rare item dropped sometimes by the Water Spirit King.
-1.4 - Spectral Update - 04/18/2018
+***
+**1.4 - Spectral Update - 04/18/2018**
 
 +Spectral Dimension
 
@@ -148,7 +156,8 @@ It's a little cute mob. When it falls or is killed on poisonous grass, turns tha
 +Spider Eye Block
 
 +Crystal Ore
-1.5 - Very Useful Update  - 04/25/2018
+***
+**1.5 - Very Useful Update  - 04/25/2018**
 
 +Strawberry, Blueberry and Blackberry
 

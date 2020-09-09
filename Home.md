@@ -6,6 +6,6 @@ You'll need to travel between a lot of dimensions, defeat powerful enemies and c
 Here's a guide on the basic progression of this mod:
 
 [Getting Started](https://github.com/raoldev/RaolCraft-Omega/wiki/Getting-Started)
-[
-The Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands)
+
+[The Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands)
 

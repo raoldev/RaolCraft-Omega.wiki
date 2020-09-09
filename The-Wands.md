@@ -2,6 +2,8 @@
 
 The **Basic Wand** is used for crafting all the other Wands, and can be crafted by surrounding a Cave Root with Amber. The **Cave Root** can only be found when mining in the surface, while the **Amber** is very common but can only be found in very little groups. There are 6 varieties of Cave Roots (one for each type of wood), but it doesn't matter which one do you use to craft the Wand.
 
+![Wands](https://i.ibb.co/fMgr1jJ/2019-07-11-19-53-59.png)
+
 Here is a list of all the wands added in RaolCraft Omega:
 
 * **Basic Wand**: it's the only one that actually consumes nothing when used. It has only a few uses: activating Gravestones and teleporting to Ender Pearl Blocks. It's required for crafting all the other Wands.

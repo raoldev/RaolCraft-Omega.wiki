@@ -1,24 +1,24 @@
-While playing RaolCraft Omega you can find a lot of new ores. The first ores you should harvest are Lead, Copper, Tin and Zinc because they are used to make the Pulverizer and the Dust Smelter, two machines that I will explain soon. The one you'll need the most will be Lead, so be sure to harvest a lot of it.
+While playing RaolCraft Omega you can find a lot of new ores. The first ores you should harvest are _Lead_, _Copper_, _Tin_ and _Zinc_ because they are used to make the Pulverizer and the Dust Smelter, two machines that I will explain soon. The one you'll need the most will be Lead, so be sure to harvest a lot of it.
 
 ![Machines](https://i.ibb.co/FX1RX6H/2019-07-11-19-40-18.png)
 
-Make the Pulverizer first. The Pulverizer is a machine used to pulverize stuff; it is mainly utilized to turn ingots into dusts but it actually has many more uses. Here is a list of all of them:
+Make the _Pulverizer_ first. The Pulverizer is a machine used to pulverize stuff; it is mainly utilized to turn ingots into dusts but it actually has many more uses. Here is a list of all of them:
 
 * Any Ingot -> Its respective Dust
-*     Wheat -> Flour
-*     Bone -> 4 Bone Meal
-*     Stone -> Cobblestone
-*     Cobblestone -> Gravel
-*     Gravel -> Flint
-*     Sugar Canes -> Sugar
-*     Wool -> 4 Strings
-*     Cobweb -> 4 Strings
-*     Coral Spider's Cobweb -> 4 Coral Spider's Silk
-*     Any Sandstone -> 4 respective Sand
+* Wheat -> Flour
+* Bone -> 4 Bone Meal
+* Stone -> Cobblestone
+* Cobblestone -> Gravel
+* Gravel -> Flint
+* Sugar Canes -> Sugar
+* Wool -> 4 Strings
+* Cobweb -> 4 Strings
+* Coral Spider's Cobweb -> 4 Coral Spider's Silk
+* Any Sandstone -> 4 respective Sand
 
 To use it just put the item to pulverize into its input slot.
 
-As already said, the main feature of the Pulverizer is to turn Ingots into Dusts. Why should you make dusts? If you are familiar with tech mods such as Thermal Expansion, dusts can be combined to make alloys. The first dust you need is the Zinc Dust, since it's used for making the Dust Smelter.
+As already said, the main feature of the Pulverizer is to turn Ingots into _Dusts_. Why should you make dusts? If you are familiar with tech mods such as Thermal Expansion, dusts can be combined to make alloys. The first dust you need is the Zinc Dust, since it's used for making the Dust Smelter.
 
 The Dust Smelter (also called "depulverizer" or "depulverizing smelter") is the opposite of the Pulverizer, it turns dusts into ingots (it won't turn flour into wheat, flint into gravel, gravel into cobblestone, etc. however. It only turns dusts into ingots).
 

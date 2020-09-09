@@ -4,17 +4,17 @@ While playing RaolCraft Omega you can find a lot of new ores. The first ores you
 
 Make the Pulverizer first. The Pulverizer is a machine used to pulverize stuff; it is mainly utilized to turn ingots into dusts but it actually has many more uses. Here is a list of all of them:
 
-    * Any Ingot - > Its respective Dust
-*     Wheat - > Flour
-*     Bone - > 4 Bone Meal
-*     Stone - > Cobblestone
-*     Cobblestone - > Gravel
-*     Gravel - > Flint
-*     Sugar Canes - > Sugar
-*     Wool - > 4 Strings
-*     Cobweb - > 4 Strings
-*     Coral Spider's Cobweb - > 4 Coral Spider's Silk
-*     Any Sandstone - > 4 respective Sand
+* Any Ingot -> Its respective Dust
+*     Wheat -> Flour
+*     Bone -> 4 Bone Meal
+*     Stone -> Cobblestone
+*     Cobblestone -> Gravel
+*     Gravel -> Flint
+*     Sugar Canes -> Sugar
+*     Wool -> 4 Strings
+*     Cobweb -> 4 Strings
+*     Coral Spider's Cobweb -> 4 Coral Spider's Silk
+*     Any Sandstone -> 4 respective Sand
 
 To use it just put the item to pulverize into its input slot.
 

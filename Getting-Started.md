@@ -35,6 +35,8 @@ Here are the basic alloys:
 Now that you know some alloys you can finally create your first [Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands) and embark on your adventure to the Water Depths! 
  
 
+***
+
 Remember when I said that the Pulverizer also turns Stone into Cobblestone (this isn't very useful), Cobblestone into Gravel and Gravel into Flint?
 
 Well, if you have a lot of cobblestone (and you probably have), you can quickly turn that cobblestone into flint to make a lot of stacks of arrows!

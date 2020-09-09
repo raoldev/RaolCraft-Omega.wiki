@@ -20,18 +20,20 @@ Repeat the process until you have 112 (or 80, again, depending if you want to ma
 
 Now that you have all these Water Essences and you built the portal, you need an igniter for opening it. The igniter is the Scepter of the Water Depths (see the recipe in JEI).  Now right-click the portal with the igniter and go through it.
 
+
+***
+
+
 You'll find yourself in a dimension filled with water, Hydrostone and Water Ore. Make sure you have a diamond pickaxe, or you won't be able to mine Water Ore. Water Ore can then be smelt to make Water Ingots.
 
 In this dimension you can also find some mobs:
 
-watermobs
-
-    The Water Spirit, an hostile melee fighter that uses a Spectral Sword. Drops Spectral Dust and, rarely, Sapphires. It is immune to fall damage;
-    The Water Archer Spirit, a Water Spirit who learnt how to use a Spectral Bow. Drops Spectral Dust, Arrows and, rarely, Sapphires;
-    The Coralmite, an hostile mob that spawns in large groups;
-    The Coral Spider, an hostile spider that does ranged attacks. When killed it can make a Coral Spider's Cobweb and can spawn a Coralmite. Drops Coral Spider's Silk, a material that can be used to make some utilities, like the Spider Wand.
-    The Guardian
-    The Enderman
+* **Water Spirit**, an hostile melee fighter that uses a Spectral Sword. Drops Spectral Dust and, rarely, Sapphires. It is immune to fall damage;
+* **Water Archer Spirit**, a Water Spirit who learnt how to use a Spectral Bow. Drops Spectral Dust, Arrows and, rarely, Sapphires;
+* **Coralmite**, a little hostile mob that spawns in large swarms;
+* **Coral Spider**, an hostile spider that does ranged attacks. When killed it can make a Coral Spider's Cobweb and can spawn a Coralmite. Drops Coral Spider's Silk, a material that can be used to make some utilities, like the Spider Wand.
+* Guardian
+* Enderman
 
  
 
@@ -39,31 +41,31 @@ In this dimension you can also find Royal Coral reefs (which are completely usel
 
  
 
-When you have a few Water Ingots, make some Pure Water Essence and a Water Wand. You can use the Water Wand for making water without having to take a bucket, but it's also used to summon the Water Spirit King.
+When you have a few Water Ingots, make some Pure Water Essence and a Water Wand. You can use the **Water Wand** for making water without having to take a bucket, but it's also used to summon the Water Spirit King.
 
  
 
-But how to summon the Water Spirit King?
+But how to summon the **Water Spirit** King?
 
-Craft a Gravestone. A Gravestone is a block used for summoning Zombies: right-click it with a Basic Wand in hand and you will summon one.
+Craft a **Gravestone**. A Gravestone is a block used for summoning Zombies: right-click it with a Basic Wand in hand and you will summon one.
 
-But it isn't its main use: if you right-click it with a Charging Wand in your hand, it will turn itself into a Charged Gravestone. Right-click this Charged Gravestone with the Water Wand in your hand and you will finally summon the Water Spirit King, the boss of this dimension.
+But it isn't its main use: if you right-click it with a **Charging Wand** in your hand, it will turn itself into a **Charged Gravestone**. Right-click this Charged Gravestone with the Water Wand in your hand and you will finally summon the **Water Spirit King**, the boss of this dimension.
 
-waterspiritking
-
-I recommend summoning the Water Spirit King in a place far from your house. He can destroy blocks in his path and summon a few aquatic mobs and also some weak explosive clones, so be prepared. It won't be too hard, though.
+I recommend summoning the Water Spirit King in a place far from your house, unless you plan to turn your garden in a swamp (or already live in one). The fight won't be too hard, though.
 
 By killing the Water Spirit King, you'll get a few items:
 
-    The Spectral Sapphire, an item used in some water-related crafting. It won't be consumed when used for crafting;
-    A Fragment of Totem of Water Breathing that can be used to craft the Totem of Water Breathing, a rare item that applies Water Breathing to the player when held in hand. You need 3 fragments for making a totem, that means that you need to fight the Water Spirit King 3 times. Making the totem is optional, so, if you want, you can just directly go to the Magma Forest;
-    The Water Spirit King's Crown, an aeshetic item that can be equipped;
-    Some Royal Souls. You will use them in some crafting recipes.
+* The **Spectral Sapphire**, an item used in some water-related crafting. It won't be consumed when used for crafting;
+* A Fragment of Totem of Water Breathing that can be used to craft the **Totem of Water Breathing**, a rare item that applies Water Breathing to the player when held in hand. You need 3 fragments for making a totem, that means that you need to fight the Water Spirit King 3 times. Making the totem is optional, so, if you want, you can just directly go to the Magma Forest;
+* The **Water Spirit King's Crown**, an aeshetic item that can be equipped;
+* Some **Royal Souls**. You will use them in some crafting recipes.
 
-You can now craft the Coral Bow, a powerful weapon.
+You can use some Royal Souls to create a **Blessing Wand**. This wand prevents some damage for some seconds (it adds absorption effect to you).
 
-You can also use some Royal Souls to create a Blessing Wand. This wand prevents some damage for some seconds (it adds absorption effect to you).
+If you want, you can also make a **Water Reactor**. It's a multiblock structure that when right-clicked with a Charging Wand in the hand, gives you 32 sponges and summons some Guardians. Here is an image showing how can you build it:
 
-If you want, you can even make a Water Reactor. It's a multiblock structure that when right-clicked with a Charging Wand in the hand, gives you 32 sponges and summons some Guardians. Here is an image showing how can you build it:Water Reactor Explaination
+
 
 What will you do with all these sponges? You can craft some Clear Glass, which is like a chiseled version of the glass.
+
+Now it's time to get to the next dimension, the Magma Forest! 

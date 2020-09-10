@@ -33,7 +33,7 @@ The **Infernal Furnace** is a block that "smelts" stuff that is already at an hi
 * **Lavic Ore-> Lavic Ingot**
 * **Glacial Metal Ore -> Glacial Metal Ingot**
 
-Yes, only two recipes for the moment. And you can't even find Glacial Metal Ore yet (you'll have to travel to another dimension...)
+The last 2 recipes need materials from the Eternal Cold, so it's just one recipe for now :P
 
  
 

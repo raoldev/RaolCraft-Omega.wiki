@@ -47,7 +47,7 @@ When you have a few Water Ingots, make some Pure Water Essence and a Water Wand.
 
 But how to summon the **Water Spirit** King?
 
-Craft a **Gravestone**. A Gravestone is a block used for summoning Zombies: right-click it with a Basic Wand in hand and you will summon one.
+Craft a [Gravestone](https://github.com/raoldev/RaolCraft-Omega/wiki/Gravestone). A Gravestone is a block used for summoning Zombies: right-click it with a Basic Wand in hand and you will summon one.
 
 But it isn't its main use: if you right-click it with a **Charging Wand** in your hand, it will turn itself into a **Charged Gravestone**. Right-click this Charged Gravestone with the Water Wand in your hand and you will finally summon the **Water Spirit King**, the boss of this dimension.
 

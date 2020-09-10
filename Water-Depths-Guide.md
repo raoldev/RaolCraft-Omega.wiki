@@ -79,4 +79,4 @@ If you want, you can also make a **Water Reactor**. It's a multiblock structure 
 
 What will you do with all these sponges? You can craft some Clear Glass, which is like a chiseled version of the glass.
 
-Now it's time to get to the next dimension, the Magma Forest! 
+Now it's time to get to the next dimension, the [Magma Forest](https://github.com/raoldev/RaolCraft-Omega/wiki/Magma-Forest-Guide)! 

@@ -35,10 +35,12 @@ In this dimension you can also find some mobs:
 
 ![Mobs](https://i.ibb.co/rtTNnRQ/2019-07-22-18-43-55.png)
 
-* **Water Spirit**, an hostile melee fighter that uses a Spectral Sword. Drops Spectral Dust and, rarely, Sapphires. It is immune to fall damage;
-* **Water Archer Spirit**, a Water Spirit who learnt how to use a Spectral Bow. Drops Spectral Dust, Arrows and, rarely, Sapphires;
-* **Coralmite**, a little hostile mob that spawns in large swarms;
-* **Coral Spider**, an hostile spider that does ranged attacks. When killed it can make a Coral Spider's Cobweb and can spawn a Coralmite. Drops Coral Spider's Silk, a material that can be used to make some utilities, like the Spider Wand.
+* **Water Spirit**, an hostile melee fighter that uses a Spectral Sword. Drops Spectral Dust and, rarely, Sapphires. It is immune to fall damage
+* **Water Archer Spirit**, a Water Spirit who learnt how to use a Spectral Bow. Drops Spectral Dust, Arrows and, rarely, Sapphires
+* **Coralmite**, a little hostile mob that spawns in large swarms
+* **Coral Spider**, an hostile spider that does ranged attacks and places cobwebs. Drops special silk which can be used to craft the Spider Wand
+* **Jellyghast**, a little flying Ghast who shoots Sapphires at Players and Coralmites
+* **Hydruid**, a magician who summons Coralmites, walks on water and attacks Players and Jellyghasts from the distance
 * Guardian
 * Enderman
 

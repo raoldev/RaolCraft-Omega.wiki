@@ -53,7 +53,7 @@ Note: while lava-fishing, your Obsidian Fishing Rod may randomly istantly break 
 
  
 
-When you are ready, right-click with the Lavic Wand in hand a **Charged Gravestone** and fight the **Fire Spirit King**.
+When you are ready, right-click with the Lavic Wand in hand a [Charged Gravestone](https://github.com/raoldev/RaolCraft-Omega/wiki/Gravestone) and fight the **Fire Spirit King**.
 
 The Fire Spirit King can be pretty hard to deal with if you leave him alone for a bit. That's because he constantly summons monsters (Fire Spirits, Fire Archer Spirits and occasionally Creepers). He also has a lot of life, so good luck. 
 

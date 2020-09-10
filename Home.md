@@ -18,6 +18,7 @@ You can download it [here](https://www.curseforge.com/minecraft/mc-mods/raolcraf
 * [Eternal Cold Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Eternal-Cold-Guide)
 * [Flora Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Flora-Guide)
 * [Celestial Ruins Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Celestial-Ruins)
+* [Original World Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Original-World-Guide)
 
 **Content:**
 * Blocks

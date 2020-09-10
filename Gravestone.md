@@ -9,6 +9,6 @@ It also has some interactions with Wands:
 There also are two secret mobs that can be summoned using a Gravestone! 
 
 A Gravestone that was charged using a Charging Wand can be used to summon the Spectral Kings:
-* **Water Wand**: Water Spirit King
-* **Lavic Wand**: Fire Spirit King
-* **Spectral Wand**: Spectral Emperor 
+* **Water Wand**: **Water Spirit King**
+* **Lavic Wand**: **Fire Spirit King**
+* **Spectral Wand**: **Spectral Emperor**

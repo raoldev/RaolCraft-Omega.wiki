@@ -4,7 +4,7 @@ This dimension was the last place to get destroyed by the Dark Emperor. It was t
 
 This dimension isn't really bound to an element, but it has a ghostly capital vibe (purple is the color of power btw). The gem connected to it is the **Amethyst**. 
 
-To get there, build a portal of **Spectral Bricks** and right-click it with the **Scepter of the Crystallized Spirits Ruins** and go though it.
+To get there, build a portal of **Spectral Bricks** and right-click it with the **Scepter of the Crystallized Spirits Ruins** and go though it. To find the materials you have to explore the [Magma Forest](https://github.com/raoldev/RaolCraft-Omega/wiki/Magma-Forest-Guide) first, though. 
 
 This dimension in mostly made of Spectral Stone, Soul Crystal Ore, Unearthly Marble and Ghoststone (you can't mine it yet because it has an harvest level of 4).
 

@@ -1,14 +1,15 @@
 The **Magma Forest** (also known as the Fire/Lavic Dimension) is the second dimension that can be explored in RaolCraft Omega. 
 ![Magma forest ](https://i.ibb.co/q9V4KrW/2019-11-24-22-35-06.png)
-It is a fire-elemental dimension, and the gem connected to it is the Ruby.
+It is a fire-elemental dimension, and the gem connected to it is the **Ruby**.
 
->Before the war, this place was the most lively forest of the Original World. It unfortunately also was the first place to get destroyed by the Dark Emperor. He burnt it and nobody could stop the fire. When the world was divided into dimensions, this forest became the fire-elemental dimension. It is said that the fire never stopped burning and still grieves this place.
+Before the war, this place was the most lively forest of the Original World. It unfortunately also was the first place to get destroyed by the Dark Emperor. He burnt it and nobody could stop the fire. When the world was divided into dimensions, this forest became the fire-elemental dimension. It is said that the fire never stopped burning and still grieves this place.
 
  
+To access this dimension, you'll have to complete the [Water Depths](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Depths-Guide) first. 
 
-Anyway, do you remember the Essence Pot? Fill it with a Sprout Amber again, but now right-click it with a lava bucket in your hand instead of a water bucket. You will get 8 Fire Essences.
+Similarly to how you did for going to the Water Depths, you can fill an **Essence Pot* with Sprout Amber, then right-click with a **Lava Bucket** to get 8 **Fire Essences**. 
 
-Now use them to make a portal of Fire Bricks. Right-click the portal with a Scepter of the Magma Forest and you can finally go to there.
+You can use them to make a portal of **Fire Bricks**. Right-click the portal with a **Scepter of the Magma Forest** and you can finally go to there.
 
  
 

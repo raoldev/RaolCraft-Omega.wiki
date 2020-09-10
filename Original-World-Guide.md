@@ -32,7 +32,7 @@ Now, you should look for two resources: Dusk Crystals and Ore of Light.
 
 **Dusk Crystals** are blocks with a crystal-like shape. They can be found in the surface of the Original World. Some biomes might have more Dusk Crystals than the others.
 
-**Ore of Light** can be found underground. It can be smelt to get **Ingots of Light**.
+**Ores of Light** can be found underground. They can be smelt to get **Ingots of Light**.
 
 You can use Dusk Crystals to create the **Key of the Darkness**, an item that you will need to get to the Dark Emperor's castle.
 

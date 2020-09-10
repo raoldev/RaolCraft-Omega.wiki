@@ -61,3 +61,5 @@ When killing the Fire Spirit King he will drop some rewards:
 * A Fragment of Totem of Fire Resistance that can be used to make a **Totem of Fire Resistance**, that (as you can guess by its name) gives you Fire Resistance when held in hand;
 * **The Fire Spirit King's Crown**, an item that can be equipped and is purely aestethic;
 * A few Royal Souls.
+
+Now that you've beaten the Water and Fire Spirit Kings it's time to fight the prime spirit: the Spectral Emperor, who can be found in [his dimension](https://github.com/raoldev/RaolCraft-Omega/wiki/Crystal-Spirits-Ruins-Guide ). 

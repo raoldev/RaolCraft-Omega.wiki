@@ -8,11 +8,11 @@ To make the portal, just place some **Flora Bricks** in the usual way and ignite
 
 In the Flora dimension you can find these mobs:
 
-* **Treant, a walking tree that attacks you on melee
-* **Explosive Treant, a Treant that wants to give you hugs, but unfortunately it explodes on contact. It's not its fault.
-* **Dreary Treant, a Treant that spawns in a specific biome
-* **Florazombie, just another Zombie variant
-* **Vegetal Skeleton, a skeleton variant
+* **Treant**, a walking tree that attacks you on melee
+* **Explosive Treant**, a Treant that wants to give you hugs, but unfortunately it explodes on contact. It's not its fault.
+* **Dreary Treant**, a Treant that spawns in a specific biome
+* **Florazombie**, just another Zombie variant
+* **Vegetal Skeleton**, a skeleton variant
 * As always, the Enderman
 
 Treants drop **Eternal Berries**, which can be eaten to restore some health (without restoring hunger) and also have a few other uses. Unlike Eternal Berries, **Undead Berries** dropped by Dreary Treants are useless right now.

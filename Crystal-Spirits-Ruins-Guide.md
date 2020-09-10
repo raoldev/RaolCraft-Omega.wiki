@@ -22,7 +22,7 @@ You can mine Soul Crystal Ore to get a **Soul Crystal**. Soul Crystals are very 
 
 The **Spectral Wand** is an item that consumes the Mana to make you fast at moving and at mining, invisible and hungry like a ghost. It will also provide some nausea though.
 
-You can also use the Spectral Wand on a **Charged Gravestone** to summon the **Spectral Emperor**.
+You can also use the Spectral Wand on a [Charged Gravestone](https://github.com/raoldev/RaolCraft-Omega/wiki/Gravestone) to summon the **Spectral Emperor**.
 
 The Spectral Emperor was the former Emperor who got trapped in a Spectral Amethyst by the Dark Emperor.
 

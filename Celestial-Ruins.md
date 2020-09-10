@@ -1,5 +1,7 @@
 The **Celestial Ruins** are the seventh dimension that can be explored in RaolCraft Omega and the last one before the Original World. 
 
+![Sky ruins](https://i.ibb.co/yYGvQSL/2019-03-31-22-43-30.png)
+
 This is an air elemental dimension. The gem related to it is the **Opal**.
 
 To get here you'll need a portal made of **Skybricks** ignited by a **Scepter of the Celestial Ruins** (you have to complete the [Flora](https://github.com/raoldev/RaolCraft-Omega/wiki/Flora-Guide) to get the materials). 

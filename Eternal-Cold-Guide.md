@@ -10,21 +10,22 @@ To access it, you will have to explore the [Soil Soul](https://github.com/raolde
 This dimension is made of Icestone, but you can also find Ice Cobblestone, Glacial Metal Ore and a new liquid, the Freezing Water.
 
 Icestone is the main block in this dimension. When broken, it gives Ice Cobblestone (unless it is broken with a Silk Touch enchanted pickaxe). The Freezing Water is a liquid which slowns mobs down. The Glacial Metal ore will be explained later.
+
 You can also find some **Frozen Fossils** scattered in the ice, which can be smelt in an **Infernal Furnace** to get some random loot! 
 
 These mobs can be found in this dimension:
 
-* Yeti Zombie, a neutral melee monster that drops leather
-    The Ice Ectoplasm, an hostile melee monster which drops a Frozen Star
-    The Ice Slime, a mob that freezes con contact
-    The Snow Chicken, a passive mob that is similar to a Chicken but also sometimes lays snowballs
-    The Enderman
+* **Yeti Zombie**, a neutral melee monster that drops leather
+* **Ice Ectoplasm**, an hostile melee monster which drops a Frozen Star
+* **Ice Slime**, a mob that freezes con contact
+* **Snow Chicken**, a passive mob that is similar to a Chicken but can also sometimes lays snowballs
+* Enderman
 
-Yeti Zombies can also be found in a festive variant. Winter Yeti Zombies (this is their name when they have a Santa's hat) also drop a Mysterious Box, which can be opened to get a random gift. You can get a special artifact by opening gifts, but you will only need it later, after defeating the Dark Emperor.
+Yeti Zombies can also be found in a festive variant. **Winter Yeti Zombies** (this is their name when they have a Santa's hat) also drop a **Mysterious Box**, which can be opened to get a random gift. You can get a special artifact by opening gifts, but you will only need it later, after defeating the Dark Emperor.
 
-Ice Ectoplasms drop a Frozen Star about 30% of the times. Keep in mind that Ectoplasms and Ghosts are not considered Spirits so they drop no Spectral Dust and aren't attacked by the Crystal Golem.
+Ice Ectoplasms drop a **Frozen Star** about 30% of the times. Keep in mind that Ectoplasms and Ghosts are not considered Spirits so they drop no Spectral Dust and aren't attacked by the Crystal Golem.
 
-In this dimension you can also find a structure, the Ice Fortress.
+In this dimension you can also find a structure, the **Ice Fortress**.
 
  
 

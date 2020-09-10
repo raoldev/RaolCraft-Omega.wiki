@@ -31,13 +31,13 @@ The Spectral Emperor was the former Emperor who got trapped in a Spectral Amethy
 
 The Spectral Emperor is a lot stronger than the Fire and Water Spirit Kings. When summoned, he is blue and will explode after a few seconds. The explosion will be huge. Then he will gain a Shield and some Elytras.
 
-While fighting him, he will occasionally summon Ghast, Spirits and Vexes. He does ranged attacks and has a lot of life, so be prepared!
+While fighting him, he will occasionally summon Ghast, Spirits and Vexes. He does ranged attacks, can teleport around and has a lot of life, so be prepared!
 
 When killing the Spectral Emperor, you will free his soul and get these drops:
 
-* **The Spectral Amethyst**, an item that can be used for a few things and stays in the crafting grid when used;
+* The **Spectral Amethyst**, an item that can be used for a few things and stays in the crafting grid when used;
 * A Fragment of **Totem of Invisibility**. Combine 3 Fragments and you will get a totem that will grant you invisibility when held in hand (obviously);
-* **The Spectral Emperor's Crown**, that, like the other crowns, is just decorative;
+* The **Spectral Emperor's Crown**, that, like the other crowns, is just decorative;
 A few Royal Souls.
 
 While fighting the Spectral Emperor, he can also drop some **Spectral Eyes**, that can be used to make a **Ghostly Wand**.

@@ -5,15 +5,13 @@ You'll need to travel between a lot of dimensions, defeat powerful enemies and c
 
 **Progression Guide:**
 
-[Getting Started](https://github.com/raoldev/RaolCraft-Omega/wiki/Getting-Started)
-
-[The Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands)
-
-[The Water Depths Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Depths)
+* [Getting Started](https://github.com/raoldev/RaolCraft-Omega/wiki/Getting-Started)
+* [The Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands)
+* [The Water Depths Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Depths)
 
 **Content:**
-Blocks
-Items
-Mobs
-Dimensions 
-Overworld Biomes
+* Blocks
+* Items
+* Mobs
+* Dimensions 
+* Overworld Biomes

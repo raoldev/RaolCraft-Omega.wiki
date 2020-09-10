@@ -23,11 +23,10 @@ You can use Eternal Berries to craft a **Flora Wand**, that consumes Mana to cre
 
 You can use some Primal Wood to craft a **Mana Infuser**. You can right-click an Eternal Berry on it to fill it with the mana-like liquid contained in the berry.
 
-You can now mana-infuse many items: for example, you can turn the Ancient Iron you found in the Soul Soil into Mana-Infused Iron. You can use as a material of to craft an armor with high enchantability.
+You can now mana-infuse many items: for example, you can turn the Ancient Iron you found in the Soul Soil into Mana-Infused Iron. You can use as a material or to craft an armor with high enchantability that also has some bonus abilities (it can prevent Arcane Silence and Mana Overload inflicted by Crypcuses for example).
 
- 
 
-You can now also craft a new very useful block: the Amulet Table. This block is able to turn the Totems you collected (if you collected some) into powerful Amulets! It doesn't work on Totems of Undying though.
+You can now also craft a new very useful block: the **Amulet Table**. This block is able to turn the **Totems** you collected (if you collected some) into powerful **Amulets**! It doesn't work on Totems of Undying (yet).
 
 Amulets have the same effects of Totems, but while Totem only work when in hand, Amulets also work while they are in the inventory! They basically grant a passive effect at the cost of an inventory slot.
 

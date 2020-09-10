@@ -32,13 +32,15 @@ Amulets have the same effects of Totems, but while Totem only work when in hand,
 
 They have a limit, though. You can't have more than one Amulet in the inventory at the same time. If you have more than one, their powers will neutralize each other making you get no effects at all!
 
-You can still combine the effects of Totems and Amulets. For example, you could have an Amulet of Fire Resistance in inventory, an Earth Totem in main hand and a Totem of Fire Resistance to get all the three effects!
+You can still combine the effects of Totems and Amulets. For example, you could have an Amulet of Fire Resistance in inventory, an Earth Totem in main hand and a Totem of Water Breathing in off hand to get all the three effects!
 
 In order to make an Amulet, you'll need a Totem (obviously) and a block of gems of the same type. For example, to make an Amulet of Fire Resistance, you'll need the respective Totem and a Ruby Block. The Totem will be consumed forever, so choose wisely (unless you want to fight the boss 9 times again)!
 
+
+***
  
 
-Anyway, talking about bosses, you should prepare yourself for this dimension's one: the Flora Golem!
+Anyway, talking about bosses, you should prepare yourself for this dimension's one: the **Flora Golem**!
 
 To summon it, use a Flora Wand on a filled Mana Infuser (not the one in your house because you know bosses like destruction).
 
@@ -46,6 +48,8 @@ Run away from it as soon as you summon it because it will explode after a few se
 
 The Flora Golem has a lot of life and many abilities: it can remove blocks in its way, summon Treants, gain random beneficial effects and plant some Royal Flytraps around it that can harm you a lot. It can also occasionally stop moving for a bit to recover some life.
 
-When killed it drops the Flora Heart and a Fragment of Totem of Flora Immunity.
+When killed it drops the **Flora Heart** and a Fragment of **Totem of Flora Immunity**.
 
-The full Totem makes you immune from the flytraps created by the Flora Wand (not the ones planted by the Flora Golem), the Explosive Treant's hugs, Scarlet Blossoms and a few more stuff. It isn't very useful right now, but it will be improved in the next update.
+The full Totem makes you immune from the flytraps created by the Flora Wand (not the ones planted by the Flora Golem), the Explosive Treant's hugs, Scarlet Blossoms and a few more stuff. But its main ability actually is to make you regenerate hunger under sunlight or when in the Flora dimension!
+
+Now that you completed Flora, it's time to get to the next dimension!

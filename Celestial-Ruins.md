@@ -11,7 +11,7 @@ It is very easy to fall in the Void, so be careful.
 Here are the mobs you can find here:
 
 * **Zombie of the Skies**, a zombie variant that often spawns with a parachute, preventing fall damage once
-* Evil Cloud**, a cloud that shoots at you while levitating
+* **Evil Cloud**, a cloud that shoots at you while levitating
 * Enderman
 
 There are many structures in this dimension. You can find towers where parachute zombies fall from, bridges, various dungeons and some scattered pieces of the Overworld.
@@ -40,7 +40,7 @@ Just don't overuse it because of fall damage :P
 
 Anyway, you can also use this Wand to summon the boss of this dimension: the **Sky Magician**.
 
-You can't summon him anywhere though. You'll need to find a specific structure where the **Sky Altar** is located (tip: see the image above).
+You can't summon him anywhere though. You'll need to find a specific structure where the **Sky Altar** is located (tip: see the image at the top of the article).
 
 You can't remove the Sky Altar (unless you have a Dark Diamond Pickaxe, which you shouldn't have), so you'll have to summon the boss in this dimension.
 

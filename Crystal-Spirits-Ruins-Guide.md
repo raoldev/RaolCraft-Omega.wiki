@@ -56,9 +56,11 @@ At the moment you can make these potions (remember to fuel the Advanced Brewing 
 
 * **Frog Leg** -> Potion of **Saturation**
 * **Glowshroom** -> Potion of **Glowing**
+* **Chorus Fruit** -> Potion of **Levitation**
+* **Terrartle Claw** -> Potion of **Haste**
 * **Soul Soil Dust** -> Potion of **Resistance**
 
-You can find most of these materials in the Overworld or in the next dimension, the Soil Soul! 
+You can find many of these materials in the Overworld or in the next dimension, the Soil Soul! 
 
 There is a special weapon hidden in a maze in the Spectral Dimension. It is the **Slowing Stick**, an item that slows down any mob or player hit with it.
 

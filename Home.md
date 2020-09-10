@@ -13,7 +13,7 @@ You can download it [here](https://www.curseforge.com/minecraft/mc-mods/raolcraf
 * [The Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands)
 * [The Water Depths Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Depths)
 * [The Magma Forest Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Magma-Forest-Guide)
-* [The Crystal Spirits Ruins Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Crystal-Spirits-Ruins-Guide)
+* [Eidolon Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Crystal-Spirits-Ruins-Guide)
 * [The Soil Soul Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Soil-Soul-Guide)
 
 **Content:**

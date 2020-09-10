@@ -18,8 +18,11 @@ The Sprout Amber will be consumed and your Essence Pot will be filled with a gre
 
 Repeat the process until you have 112 (or 80, again, depending if you want to make the corners of the portal too) Water Essences. Believe me, they aren't too many (you just need a lot of Chorus Fruits).
 
-Now that you have all these Water Essences and you built the portal, you need an igniter for opening it. The igniter is the Scepter of the Water Depths (see the recipe in JEI).  Now right-click the portal with the igniter and go through it.
+![Essence pot](https://i.ibb.co/rvHLDsd/2019-07-11-20-04-29.png)
 
+Now that you have all these Water Essences and you built the portal, you need an igniter for opening it. The igniter is the **Scepter of the Water Depths** (see the recipe in JEI).  Now right-click the portal with the igniter and go through it.
+
+![Water portal](https://i.ibb.co/PxwPTVj/2019-07-11-20-10-40.png)
 
 ***
 

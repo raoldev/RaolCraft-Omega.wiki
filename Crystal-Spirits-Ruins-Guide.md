@@ -1,8 +1,11 @@
-The Crystallised Spirits Ruins (which also known as Spectral Dimension but will soon be renamed to **Eidolon** since the current name is a very weird one) is the third dimension that can be explored in RaolCraft Omega. 
+The **Crystallised Spirits Ruins** (which also known as Spectral Dimension but will soon be renamed to **Eidolon** since the current name is a very weird one) is the third dimension that can be explored in RaolCraft Omega. 
 
-This dimension was the last place to get destroyed by the Dark Emperor. It was the capital of the world, where the Emperor lived. During the war, the Dark Emperor killed the former Emperor and trapped him in a mysterious space using a Spectral Amethyst. He became the new Emperor but he reigned so violently that people quickly rebelled to him. He decided to turn them into crystals, confine them into a different dimension and build a new home in the remaking part of the Original World with his remaining loyal servants. Now this place is the Spectral Dimension and is only inhabited by the Spirits who managed to not get turned into crystals.
+![Spectral dimension](https://i.ibb.co/0yxy5hG/2019-04-13-16-38-53.png)
 
-This dimension isn't really bound to an element, but it has a ghostly capital vibe (purple is the color of power btw). The gem connected to it is the **Amethyst**. 
+This dimension isn't really bound to an element, but it has a ghostly capital vibe (purple is the color of power btw). The gem connected to it is the **Amethyst**.
+
+Eidolon was the last place to get destroyed by the Dark Emperor. It was the capital of the world, where the Emperor lived. During the war, the Dark Emperor killed the former Emperor and trapped him in a mysterious space using a Spectral Amethyst. He became the new Emperor but he reigned so violently that people quickly rebelled to him. He decided to turn them into crystals, confine them into a different dimension and build a new home in the remaking part of the Original World with his remaining loyal servants. Now this place is the Spectral Dimension and is only inhabited by the Spirits who managed to not get turned into crystals.
+ 
 
 To get there, build a portal of **Spectral Bricks** and right-click it with the **Scepter of the Crystallized Spirits Ruins** and go though it. To find the materials you have to explore the [Magma Forest](https://github.com/raoldev/RaolCraft-Omega/wiki/Magma-Forest-Guide) first, though. 
 

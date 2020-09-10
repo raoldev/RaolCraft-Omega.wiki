@@ -35,7 +35,7 @@ They have a limit, though. You can't have more than one Amulet in the inventory 
 
 You can still combine the effects of Totems and Amulets. For example, you could have an Amulet of Fire Resistance in inventory, an Earth Totem in main hand and a Totem of Water Breathing in off hand to get all the three effects!
 
-In order to make an Amulet, you'll need a Totem (obviously) and a block of gems of the same type. For example, to make an Amulet of Fire Resistance, you'll need the respective Totem and a Ruby Block. The Totem will be consumed forever, so choose wisely (unless you want to fight the boss 9 times again)!
+In order to make an Amulet, you'll need a Totem (obviously) and a block of gems of the same type. For example, to make an Amulet of Fire Resistance, you'll need the respective Totem and a Ruby Block. The Totem will be consumed forever, so choose wisely (unless you want to fight the boss 3 times again)!
 
 
 ***

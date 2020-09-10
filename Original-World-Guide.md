@@ -90,4 +90,4 @@ A lot of stuff, right? Wait - were you waiting for a totem? No, unfortunately th
 
 After beating the Emperor, a portal should spawn replacing the window of the castle. You can use it to get back to the Overworld. 
 
-Now that you defeated the Dark Emperor, it isn't over yet! It's time for the endgame quests! 
+Now that you defeated the Dark Emperor, it isn't over yet! It's time for the [endgame quests](https://github.com/raoldev/RaolCraft-Omega/wiki/After-the-battle)! 

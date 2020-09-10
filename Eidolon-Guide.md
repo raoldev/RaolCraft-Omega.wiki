@@ -35,10 +35,10 @@ While fighting him, he will occasionally summon Ghast, Spirits and Vexes. He doe
 
 When killing the Spectral Emperor, you will free his soul and get these drops:
 
-* The **Spectral Amethyst**, an item that can be used for a few things and stays in the crafting grid when used;
-* A Fragment of **Totem of Invisibility**. Combine 3 Fragments and you will get a totem that will grant you invisibility when held in hand (obviously);
-* The **Spectral Emperor's Crown**, that, like the other crowns, is just decorative;
-A few Royal Souls.
+* The **Spectral Amethyst**, an item that can be used for a few things and stays in the crafting grid when used
+* A Fragment of **Totem of Invisibility**. Combine 3 Fragments and you will get a totem that will grant you invisibility when held in hand (obviously)
+* The **Spectral Emperor's Crown**, that, like the other crowns, is just decorative
+* A few Royal Souls
 
 While fighting the Spectral Emperor, he can also drop some **Spectral Eyes**, that can be used to make a **Ghostly Wand**.
 

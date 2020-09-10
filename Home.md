@@ -19,7 +19,7 @@ You can download it [here](https://www.curseforge.com/minecraft/mc-mods/raolcraf
 * [Flora Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Flora-Guide)
 * [Celestial Ruins Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Celestial-Ruins)
 * [Original World Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Original-World-Guide)
-* [After the Battle](https://github.com/raoldev/RaolCraft-Omega/wiki/After-the-battle)
+* [After the battle](https://github.com/raoldev/RaolCraft-Omega/wiki/After-the-battle)
 
 **Content:**
 * Blocks

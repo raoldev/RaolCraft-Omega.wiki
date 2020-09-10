@@ -12,6 +12,7 @@ You can download it [here](https://www.curseforge.com/minecraft/mc-mods/raolcraf
 * [Getting Started](https://github.com/raoldev/RaolCraft-Omega/wiki/Getting-Started)
 * [The Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands)
 * [The Water Depths Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Depths)
+* [The Magma Forest Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Magma-Forest-Guide)
 
 **Content:**
 * Blocks

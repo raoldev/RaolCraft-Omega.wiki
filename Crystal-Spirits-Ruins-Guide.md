@@ -1,30 +1,28 @@
-Now that you defeated the Water and Fire Spirit Kings, it's time to fight the prime spirit: the Spectral Emperor.
-
-To fight him, you have to go to the "Cristallized Spirits Ruins" a dimension also known as the Spectral Dimension.
+The Crystallised Spirits Ruins (which also known as Spectral Dimension but will soon be renamed to **Eidolon** since the current name is a very weird one) is the third dimension that can be explored in RaolCraft Omega. 
 
 This dimension was the last place to get destroyed by the Dark Emperor. It was the capital of the world, where the Emperor lived. During the war, the Dark Emperor killed the former Emperor and trapped him in a mysterious space using a Spectral Amethyst. He became the new Emperor but he reigned so violently that people quickly rebelled to him. He decided to turn them into crystals, confine them into a different dimension and build a new home in the remaking part of the Original World with his remaining loyal servants. Now this place is the Spectral Dimension and is only inhabited by the Spirits who managed to not get turned into crystals.
 
- 
+This dimension isn't really bound to an element, but it has a ghostly capital vibe (purple is the color of power btw). The gem connected to it is the **Amethyst**. 
 
-To get there, build a portal of Spectral Bricks and right-click it with the Scepter of the Crystallized Spirits Ruins and go though it.
+To get there, build a portal of **Spectral Bricks** and right-click it with the **Scepter of the Crystallized Spirits Ruins** and go though it.
 
-This dimension in mainly made of Spectral Stone, Soul Crystal Ore, Unearthly Marble and Ghoststone (you can't mine it yet because it has an harvest level of 4).
+This dimension in mostly made of Spectral Stone, Soul Crystal Ore, Unearthly Marble and Ghoststone (you can't mine it yet because it has an harvest level of 4).
 
 In this dimension there also are some mobs (some of them only spawn in dungeons and structures):
 
-    The Royal Spirit, a stronger Spirit;
-    The Defender Spirit, a Spirit with a shield;
-    The Wizard Spirit, a Spirit that does ranged attacks;
-    The Spectral Beast, a little blue monster;
-    The Spirit
-    The Ghast
-    The Enderman
+* **Royal Spirit**, a stronger Spirit;
+* **Defender Spirit**, a Spirit with a shield;
+* **Wizard Spirit**, a Spirit that does ranged attacks;
+* **Spectral Beast**, a little blue monster;
+* Spirit
+* Ghast
+* Enderman
 
-You can mine Soul Crystal Ore to get a Soul Crystal. Soul Crystals are very useful items: you can use them for making a lot of decorative blocks, a few stuff and the Spectral Wand.
+You can mine Soul Crystal Ore to get a **Soul Crystal**. Soul Crystals are very useful items: you can use them for making a lot of decorative blocks, a few utilities and the Spectral Wand.
 
-The Spectral Wand is an item that consumes the Mana to make you fast at moving and at mining, invisible and hungry like a ghost. It will also provide some nausea.
+The **Spectral Wand** is an item that consumes the Mana to make you fast at moving and at mining, invisible and hungry like a ghost. It will also provide some nausea though.
 
-You can also use the Spectral Wand on a Charged Gravestone to summon the Spectral Emperor.
+You can also use the Spectral Wand on a **Charged Gravestone** to summon the **Spectral Emperor**.
 
 The Spectral Emperor was the former Emperor who got trapped in a Spectral Amethyst by the Dark Emperor.
 

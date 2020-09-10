@@ -16,6 +16,7 @@ You can download it [here](https://www.curseforge.com/minecraft/mc-mods/raolcraf
 * [Eidolon Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Crystal-Spirits-Ruins-Guide)
 * [Soil Soul Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Soil-Soul-Guide)
 * [Eternal Cold Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Eternal-Cold-Guide)
+* [Flora Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Flora-Guide)
 
 **Content:**
 * Blocks

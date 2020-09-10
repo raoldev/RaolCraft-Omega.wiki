@@ -4,7 +4,7 @@
 
 The gem related to this dimension is the **Peridot**, so you'll need a few of them to get here.
 
-You have to complete the [Soul Soil](https://github.com/raoldev/RaolCraft-Omega/wiki/Soil-Soul-Guide) dimension to get here. 
+You have to complete the [Eternal Cold](https://github.com/raoldev/RaolCraft-Omega/wiki/Eternal-Cold-Guide) dimension to get here. 
 To make the portal, just place some **Flora Bricks** in the usual way and ignite them using a **Flora Scepter**. _Yes, I got very creative with names here._
 
 In the Flora dimension you can find these mobs:

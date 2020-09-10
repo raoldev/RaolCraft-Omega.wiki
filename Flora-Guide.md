@@ -53,4 +53,4 @@ When killed it drops the **Flora Heart** and a Fragment of **Totem of Flora Immu
 
 The full Totem makes you immune from the flytraps created by the Flora Wand (not the ones planted by the Flora Golem), the Explosive Treant's hugs, Scarlet Blossoms and a few more stuff. But its main ability actually is to make you slowly regenerate hunger under sunlight or when in the Flora dimension!
 
-Now that you completed Flora, it's time to get to the next dimension!
+Now that you completed Flora, it's time to get to the [next dimension](https://github.com/raoldev/RaolCraft-Omega/wiki/Celestial-Ruins)!

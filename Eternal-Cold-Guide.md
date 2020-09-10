@@ -45,6 +45,7 @@ The Ice Wand can be used to place some Ice (tell me if you find anything useful 
 
  
 
+
 To summon him, you'll have to craft a Ice Altar using some Frozen Stars, place it on 2 Ice Bricks (not the Frostbricks, but the Ice Bricks) and right-click it with an Ice Wand in hand.
 
 The Ice Ghost is a fast and powerful melee monster that can summon some Ice Slimes to freeze you. This combination of powers probably is a bit too devastating, so it will be nerfed in the future. 
@@ -55,10 +56,13 @@ The **Mana Crystal** is the trophy item needed to go to the next dimension, but 
 
 The Fragments of Totem of Ice Affinity can be combined in the usual way to create a **Totem of Ice Affinity**. This Totem makes you swim faster in Freezing Water and also prevents you from being frozen.
 
+
 Yes, because you can now freeze enemies (just like Ice Slimes can freeze you)! Just craft a few **Freezing Snowballs** and throw them to the targets and they will get frozen for a few seconds, or until someone breaks the ice they are trapped into (doing so will damage the frozen mobs a bit).
 
 Not all the mobs can be frozen (mobs from the Eternal Cold and bosses are immune for example). The Freezing Snowballs actually have a positive effect on Snowmen.
 
 The Freeze effect can't be removed by Milk.
+
+
 
 *Actually, there's a way to smelt Glacial Metal Ore directly into Glacial Metal Ingots. Just read the first chapters of this progression guide again if you can't remember :)

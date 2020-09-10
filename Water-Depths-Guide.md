@@ -1,5 +1,7 @@
 The **Water Depths** (also known as the Water Dimension) is the first dimension you can explore in RaolCraft Omega. 
 
+![Water depths](https://i.ibb.co/pJKBk3g/2019-04-13-16-36-10.png)
+
 This dimension used to be a big commercial city, but it was submerged by a great tsunami caused by the Dark Emperor. Its inhabitants became Spirits and when the Original World was divided in dimensions, everything here became water-elemental, including the dimension itself.
 
 The gem connected to this dimension is the **Sapphire**, so mine it when you find it.
@@ -30,6 +32,8 @@ Now that you have all these Water Essences and you built the portal, you need an
 You'll find yourself in a dimension filled with water, Hydrostone and Water Ore. Make sure you have a diamond pickaxe, or you won't be able to mine Water Ore. Water Ore can then be smelt to make Water Ingots.
 
 In this dimension you can also find some mobs:
+
+![Mobs](https://i.ibb.co/rtTNnRQ/2019-07-22-18-43-55.png)
 
 * **Water Spirit**, an hostile melee fighter that uses a Spectral Sword. Drops Spectral Dust and, rarely, Sapphires. It is immune to fall damage;
 * **Water Archer Spirit**, a Water Spirit who learnt how to use a Spectral Bow. Drops Spectral Dust, Arrows and, rarely, Sapphires;

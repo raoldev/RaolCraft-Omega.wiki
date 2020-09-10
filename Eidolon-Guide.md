@@ -1,4 +1,4 @@
-The **Crystallised Spirits Ruins** (which also known as Spectral Dimension but will soon be renamed to **Eidolon** since the current name is a very weird one) is the third dimension that can be explored in RaolCraft Omega. 
+**Eidolon** (which is still known ingame as the _Crystallised Spirits Ruins_, which is a very weird name) is the third dimension that can be explored in RaolCraft Omega. 
 
 ![Spectral dimension](https://i.ibb.co/0yxy5hG/2019-04-13-16-38-53.png)
 

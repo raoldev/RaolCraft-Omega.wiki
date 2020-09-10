@@ -2,7 +2,7 @@ The **Soil Soul** (also known as Earth Dimension, will soon be renamed to someth
 
 This place was reduced in this state by an earthquake made by the Dark Emperor to defeat the rebels (the same earthquake that caused the tsunami in the water dimension). Right now, this dimension is only inhabited by undead miners (during the war, some avaricious people realized the potential of the mines here and started collecting precious stones there, until they became zombies for some mysterious events).
 
-To go here, you have to build a portal of Earth Bricks and trigger it with a Scepter of the Soul Soil.
+To go here, you have to explore [Eidolon](https://github.com/raoldev/RaolCraft-Omega/wiki/Crystal-Spirits-Ruins-Guide), then build a portal of **Earth Bricks** and trigger it with a **Scepter of the Soul Soil**.
 
 This dimension is like a cave made of Earthstone, where Ancient Iron, Megadiamond and Superior Amber ores are found. You can't mine Superior Amber Ore yet.
 

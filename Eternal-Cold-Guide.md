@@ -9,11 +9,12 @@ To access it, you will have to explore the [Soil Soul](https://github.com/raolde
 
 This dimension is made of Icestone, but you can also find Ice Cobblestone, Glacial Metal Ore and a new liquid, the Freezing Water.
 
-Icestone is just the main block of this dimension. When broken, it gives Ice Cobblestone (unless it is broken with a Silk Touch enchanted pickaxe). The Freezing Water is a liquid which slowns mobs down. The Glacial Metal ore will be explained later.
+Icestone is the main block in this dimension. When broken, it gives Ice Cobblestone (unless it is broken with a Silk Touch enchanted pickaxe). The Freezing Water is a liquid which slowns mobs down. The Glacial Metal ore will be explained later.
+You can also find some **Frozen Fossils** scattered in the ice, which can be smelt in an **Infernal Furnace** to get some random loot! 
 
 These mobs can be found in this dimension:
 
-    The Yeti Zombie, a neutral melee monster that drops leather
+* Yeti Zombie, a neutral melee monster that drops leather
     The Ice Ectoplasm, an hostile melee monster which drops a Frozen Star
     The Ice Slime, a mob that freezes con contact
     The Snow Chicken, a passive mob that is similar to a Chicken but also sometimes lays snowballs

@@ -1,6 +1,11 @@
-This is the coolest dimension. Literally, you freeze here!
+The **Eternal Cold** (also known as the Ice Dimension) is the fifth dimension that can be explored in RaolCraft Omega, and also the coolest one. Literally, you freeze there!
 
-Its portal is made using Frostbricks and can be opened using a Scepter of the Eternal Cold.
+![Ice dimension](https://i.ibb.co/drNHjf5/2018-12-21-21-00-10.png)
+_Ignore the minimap plz_
+
+This dimension can be seen as a polar opposite to the Nether. The gem it's connected to is the **Turquoise**.
+
+To access it, you will have to explore the [Soil Soul](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Soil-Soul-Guide) first. The portal is made using **Frostbricks** and can be opened using a **Scepter of the Eternal Cold**.
 
 This dimension is made of Icestone, but you can also find Ice Cobblestone, Glacial Metal Ore and a new liquid, the Freezing Water.
 

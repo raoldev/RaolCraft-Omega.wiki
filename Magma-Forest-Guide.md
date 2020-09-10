@@ -32,14 +32,12 @@ The **Infernal Furnace** is a block that "smelts" stuff that is already at an hi
 
 * **Lavic Ore-> Lavic Ingot**
 * **Glacial Metal Ore -> Glacial Metal Ingot**
+* **Frozen Fossil -> Random loot**
 
 The last 2 recipes need materials from the Eternal Cold, so it's just one recipe for now :P
 
- 
-
 The Infernal Furnace consumes 1 **Hot Coal** per item smelt (For crafting Hot Coal surround Coal with Hot Netherrack). 
 
- 
 
 Mine some Lavic Ore and smelt it using your Infernal Furnace. Now you have Lavic Ingots. You can use them to create powerful **Lava Tools**, which are more efficient and powerful than the Diamond ones. However, they still have the same harvest level (3) so they can't break any new block diamond tools weren't able to. The best thing about these tools is that Lavic Ore is very common so don't care if you lose them! You can't make armor with them, though.
 

@@ -1,6 +1,8 @@
-Now let's go to the next dimension, the Magma Forest (also known as the Fire/Lavic Dimension). This is a fire-elemental dimension, and the gem connected to it is the Ruby.
+The **Magma Forest** (also known as the Fire/Lavic Dimension) is the second dimension that can be explored in RaolCraft Omega. 
+![Magma forest ](https://i.ibb.co/q9V4KrW/2019-11-24-22-35-06.png)
+It is a fire-elemental dimension, and the gem connected to it is the Ruby.
 
-Before the war, this place was the most lively forest of the Original World. It unfortunately also was the first place to get destroyed by the Dark Emperor. He burnt it and nobody could stop the fire. When the world was divided into dimensions, this became the fire-elemental dimension. It is said that the fire never stopped burning and still grieves this place.
+>Before the war, this place was the most lively forest of the Original World. It unfortunately also was the first place to get destroyed by the Dark Emperor. He burnt it and nobody could stop the fire. When the world was divided into dimensions, this forest became the fire-elemental dimension. It is said that the fire never stopped burning and still grieves this place.
 
  
 

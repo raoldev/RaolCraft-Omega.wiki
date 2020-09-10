@@ -1,25 +1,27 @@
-`The Original World. Where all the other dimensions came from, including the Overworld (but not including the Nether, the End and dimensions from other mods...). The long war between the light and the darkness caused it to split into many elemental realms.
+The Original World. Where all the other dimensions came from, including the Overworld (but not including the Nether, the End and dimensions from other mods...). The long war between the light and the darkness caused it to split into many elemental realms.
 
-In the while, the Dark Emperor reigned here, turning it into the shadow of the Overworld.`
+In the while, the Dark Emperor reigned here, turning it into the shadow of the Overworld.
 
 
 
-The Original World is the eighth and last dimension of RaolCraft Omega. The gems associated to it are both **Moonstone** and **Onyx**. 
+The **Original World** is the eighth and last dimension of RaolCraft Omega. The gems associated to it are both **Moonstone** and **Onyx**. 
 
 Anyway, if you completed all the progression to this point, congratulations! You've explored all those diverse realms and defeated their lords! Now, are you ready to fight the cause of all this chaos?
 
 So, now, build a portal of-
 
-Wait, now it's different. You fought all those bosses for a reason. The Original World is well separated from the other dimensions and only the worthy who managed to travel between all the realms the Original World was split into and defeated their bosses is allowed to access. That's why there are no Endermen here.
+Wait, now it's different. You fought all those bosses for a reason. The Original World is well separated from the other dimensions and only the worthy who managed to travel between all the realms the Original World was split into and defeated their bosses are allowed to access. That's why there are no Endermen here.
 
-Anyway, to go here, craft an Altar of the Origin and place it. Open its GUI and insert there a gem for each color. Now make sure there is a lot of space in front of the Altar, then charge it using a Charging Wand.
+Anyway, to go here, craft an **Altar of the Origin** and place it. Open its GUI and insert there a gem for each color. Now make sure there is a lot of space in front of the Altar, then charge it using a Charging Wand.
 
-This way you will get the portal structure. Don't try to destroy it, because the blocks won't drop. To light the portal, use a Key of the Light.
+This way you will get the portal structure. Don't try to destroy it, because the blocks won't drop. To light the portal, use a **Key of the Light**.
 
 You can finally go to the Original World. Take with you the Key of the Light, because you'll need it later.
 
-You should also take with yourself the rewards for beating the elemental lords: I'm talking about the Spectral Sapphire, the Spectral Ruby, the Spectral Amethyst, the Heart of Earth, the Mana Crystal, the Flora Heart and the Primal Cloud.
+You should also take with yourself the rewards for beating the elemental lords: I'm talking about the **Spectral Sapphire**, the **Spectral Ruby**, the **Spectral Amethyst**, the **Heart of Earth**, the **Mana Crystal**, the **Flora Heart** and the **Primal Cloud**.
 
+
+***
  
 
 Now you are in the Original World. It looks like a dark version of the Overworld. Be careful, because many dangerous mobs can be found here, and they are:

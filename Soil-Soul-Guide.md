@@ -34,5 +34,5 @@ You can use **Refined Megadiamonds** to craft a **Earth Altar**. Place the Earth
 
 When killed, the Terra Beast drops these items on the ground:
 
-* **The Heart of Earth**, the trophy item need to go to the next dimension, the Eternal Cold
+* **The Heart of Earth**, the trophy item need to go to the next dimension, the [Eternal Cold](https://github.com/raoldev/RaolCraft-Omega/wiki/Eternal-Cold-Guide)
 * A Fragment of **Earth Totem**, used to craft a totem that prevents suffocation caused by gravel, sand, etc.

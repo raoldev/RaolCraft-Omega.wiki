@@ -29,7 +29,8 @@ Now that you are in the Magma Forest you should start breaking a few **Hot Nethe
 Hot Netherrack is used for a few things (including some decorative blocks) and one of these is the Infernal Furnace.
 
 
-The **Infernal Furnace** is a block that "smelts" stuff that is already at an high temperature (you can say it "awakens the true fire power of lavic items"). Here are its recipes:
+
+The **Infernal Furnace** is a block that "smelts" stuff that either is already at an high temperature (you can say it "awakens the true fire power of lavic items") or at a very low one. Here are its recipes:
 
 * **Lavic Ore-> Lavic Ingot**
 * **Glacial Metal Ore -> Glacial Metal Ingot**

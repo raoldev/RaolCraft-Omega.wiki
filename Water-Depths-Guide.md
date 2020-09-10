@@ -66,10 +66,10 @@ It'a recommended to summon the Water Spirit King in a place far from your house,
 
 By killing the Water Spirit King, you'll get a few items:
 
-* The **Spectral Sapphire**, an item used in some water-related crafting. It won't be consumed when used for crafting;
-* A Fragment of Totem of Water Breathing that can be used to craft the **Totem of Water Breathing**, a rare item that applies Water Breathing to the player when held in hand. You need 3 fragments for making a totem, that means that you need to fight the Water Spirit King 3 times. Making the totem is optional, so, if you want, you can just directly go to the Magma Forest;
-* The **Water Spirit King's Crown**, an aeshetic item that can be equipped;
-* Some **Royal Souls**. You will use them in some crafting recipes.
+* The **Spectral Sapphire**, an item used in some water-related crafting. It won't be consumed when used for crafting
+* A Fragment of Totem of Water Breathing that can be used to craft the **Totem of Water Breathing**, a rare item that applies Water Breathing to the player when held in hand. You need 3 fragments for making a totem, that means that you need to fight the Water Spirit King 3 times. Making the totem is optional, so, if you want, you can just directly go to the Magma Forest
+* The **Water Spirit King's Crown**, an aeshetic item that can be equipped
+* Some **Royal Souls**. You will use them in some crafting recipes
 
 You can use some Royal Souls to create a **Blessing Wand**. This wand prevents some damage for some seconds (it adds absorption effect to you).
 

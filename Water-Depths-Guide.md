@@ -39,8 +39,8 @@ In this dimension you can also find some mobs:
 * **Water Archer Spirit**, a Water Spirit who learnt how to use a Spectral Bow. Drops Spectral Dust, Arrows and, rarely, Sapphires
 * **Coralmite**, a little hostile mob that spawns in large swarms
 * **Coral Spider**, an hostile spider that does ranged attacks and places cobwebs. Drops special silk which can be used to craft the Spider Wand
-* **Jellyghast**, a little flying Ghast who shoots Sapphires at Players and Coralmites
-* **Hydruid**, a magician who summons Coralmites, walks on water and attacks Players and Jellyghasts from the distance
+* **Jellyghast**, a little flying Ghast who shoots Sapphires at players and Coralmites
+* **Hydruid**, a magician who summons Coralmites, walks on water and attacks players and Jellyghasts from the distance
 * Guardian
 * Enderman
 
@@ -60,7 +60,9 @@ Craft a [Gravestone](https://github.com/raoldev/RaolCraft-Omega/wiki/Gravestone)
 
 But it isn't its main use: if you right-click it with a **Charging Wand** in your hand, it will turn itself into a **Charged Gravestone**. Right-click this Charged Gravestone with the Water Wand in your hand and you will finally summon the **Water Spirit King**, the boss of this dimension.
 
-I recommend summoning the Water Spirit King in a place far from your house, unless you plan to turn your garden in a swamp (or already live in one). The fight won't be too hard, though.
+![Water Spirit King](https://i.ibb.co/2K5D5SD/2019-07-11-20-22-17.png)
+
+It'a recommended to summon the Water Spirit King in a place far from your house, unless you plan to turn your garden in a swamp (or already live in one). The fight won't be too hard, though.
 
 By killing the Water Spirit King, you'll get a few items:
 

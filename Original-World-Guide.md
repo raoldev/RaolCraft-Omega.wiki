@@ -28,27 +28,27 @@ Now you are in the Original World. It looks like a dark version of the Overworld
 
 Wait! I won't tell you this time! You'll have to discover them by yourself :)
 
-Now, you should look for two resources: Dusk Crystals and Ores of Light.
+Now, you should look for two resources: Dusk Crystals and Ore of Light.
 
-Dusk Crystals are some blocks with a crystal-like shape. They can be found in the surface of the Original World. Some biomes might have more Dusk Crystals than the others.
+**Dusk Crystals** are blocks with a crystal-like shape. They can be found in the surface of the Original World. Some biomes might have more Dusk Crystals than the others.
 
-Ores of Light can be found underground. They can be smelt to get Ingots of Light.
+**Ore of Light** can be found underground. It can be smelt to get **Ingots of Light**.
 
-You can use Dusk Crystals to create the Key of the Darkness, an item that you will need to get to the Dark Emperor's castle.
+You can use Dusk Crystals to create the **Key of the Darkness**, an item that you will need to get to the Dark Emperor's castle.
 
-You can also use them to create the Obscure Wand, a powerful artifact that gives you great powers but at a cost. Just try it (while having a bucket of milk in the inventory, you'll understand why) before actually using it in fights.
+You can also use them to create the **Obscure Wand**, a powerful artifact that gives you great powers but at a cost. Just try it (while having a bucket of milk in the inventory, you'll understand why) before actually using it in fights.
 
-You can use the Ingots of the Light to craft some Altars of the Light. Craft 7 of them and keep them in your inventory, because you'll need them later.
+You can use the Ingots of the Light to craft some **Altars of the Light**. Craft 7 of them and keep them in your inventory, because you'll need them later.
 
-The Ingots of the Light can also be used to create the Wand of the Light. It doesn't really do much actually, it just places some impalpable and barely visible source of light.
+The Ingots of the Light can also be used to create the **Wand of the Light**. It doesn't really do much actually, it just places some impalpable and barely visible source of light.
 
-But the most interesting use probably is the Armor of the Light: it is the best in the mod and provides more protection than the Diamond one! Did you really think you were going to fight the Dark Emperor with a regular Diamond Armor?
+But the most interesting use probably is the **Armor of the Light**: it is the best in the mod and provides more protection than the Diamond one! _Did you really think you were going to fight the Dark Emperor with a regular Diamond Armor?_
 
- 
+*** 
 
-Now, you should look for the Dark Emperor's castle. It can sometimes be found very near to the portal, but can also be very far away, so a Sky Wand would be useful for traveling here. For some mysterious reasons, there isn't just one castle, but many. Who knows where could the others appear from...
+Now, you should look for the **Dark Emperor's Castle**. It can sometimes be found very near to the portal, but can also be very far away, so a Sky Wand would be useful for traveling here. For some mysterious reasons, there isn't just one castle, but many. Who knows where could the others appear from...
 
-Anyway, once you've found the castle, you would notice there is no way to get into it, because the bricks can't be broken and the entrance is blocked by a Barrier of Darkness. This is where the Key of the Darkness comes in! Just use it on the barrier and it will vanish forever!
+Anyway, once you've found the castle, you would notice there is no way to get into it, because the bricks can't be broken and the entrance is blocked by a **Barrier of Darkness**. This is where the *'Key of the Darkness** comes in! Just use it on the barrier and it will vanish forever!
 
  
 
@@ -58,32 +58,36 @@ You can find many unique decorations here, from mysterious paintings to statues 
 
  
 
-You should look for the throne room,where you can fight the Dark Emperor. Once you will get there, however, you will realize there only is an empty room with some guards, a bunch of statues and a big window. And there also are two paintings, one depicting the Emperor burning the magma forest and the other one is mysterious. It looks like the Dark Emperor, but in a grey world...
+You should look for the throne room, where you can fight the Dark Emperor. Once you will get there, however, you will realize there only is an empty room with some guards, a bunch of statues and a big window. And there also are two paintings, one depicting the Emperor burning the Magma Forest and the other one is rather strange. It looks like the Dark Emperor, but in shades of grey...
 
 There is no Dark Emperor here. And the reason is it was confined in another space to prevent more destruction. He's still alive though, and the Original World will stay in this condition until someone will defeat him.
 
-You can see that near to the window there are some blocks which seem to be waiting for someone to perform a ritual. The ritual for summoning the Dark Emperor back. Now, place the Altars of the Light on top of the glass blocks, then put the elemental items (the spectral sapphire, etc.) on them by right-clicking the Altars. If you don't know where to place the elemental rewards, you can look at the blocks under the glass, at the direction they are facing or you could just look at the RaolCraft thumbail.
+You can see that near to the window there are some blocks which seem to be waiting for someone to perform a **ritual**. The ritual for summoning the Dark Emperor back. Now, place the **Altars of the Light** on top of the glass blocks, then put the **elemental items** (the Spectral Sapphire, etc.) on them by right-clicking the Altars. If you don't know where to place the elemental rewards, you can look at the blocks under the glass, at the direction they are facing or the RaolCraft thumbail.
 
-Now, right-click the block at the center with the Key of the Light to start the fight.
+Now, right-click the block at the center with the **Key of the Light** to start the fight.
 
+
+***
  
 
-The Dark Emperor is the strongest boss. He has 1000 life, a lot of attack and many abilities. He can heal, summon allies, gain random beneficial status effects and much more. Some of his abilities are a reference to the ones of the bosses you fought previously.
+The **Dark Emperor** is the strongest boss. He has 1000 life, a lot of attack and many abilities. He can heal, summon allies, gain random beneficial status effects and much more. Some of his abilities are a reference to the ones of the bosses you fought previously.
 
 It won't be an easy fight.
 
- 
+*** 
 
 If you manage to beat him, then congratulations! You've just saved the Original World and all the other dimensions from the complete eclipse and completed the mod! Well done!
 
 Anyway, what are the rewards for beating this formidable boss? Here are them:
 
-    32 Dark Diamonds: they can be used to craft the best tools of the mod and unlock the next harvest tier!
-    The Seeds of the Light: to bring the light back to the world
-    The Dark Emperor's Crown: to show who's the king now
-    Historia Imperatoris Obscuri: the story of the Dark Emperor, written by himself. Contains a little plot twist
-    A lot of experience
+* **32 Dark Diamonds**: they can be used to craft the best tools of the mod and unlock the next harvest tier!
+* The **Seeds of the Light**: to bring the light back to the world
+The **Dark Emperor's Crown**: to show who's boss now
+* **Historia Imperatoris Obscuri**: the story of the Dark Emperor, written by himself. _Contains a little plot twist_
+* A lot of experience
 
-A lot of stuff, right? Wait - were you waiting for a totem? No, unfortunately the Dark Emperor drops no Totem (or at least not yet). But there actually is a Totem you can obtain and it is well hidden in this dimension. But RaolCraft won't be enough to find it ;)
+A lot of stuff, right? Wait - were you waiting for a totem? No, unfortunately the Dark Emperor drops no Totem (or at least not yet). But there actually is a **Totem** you can obtain and it is well **hidden in this dimension**. But RaolCraft won't be enough to find it ;)
 
-In the future the Emperor will also spawn a portal to the Overworld in the location of the big mirror. For the moment, you'll have to go back to the portal yourself.
+After beating the Emperor, a portal should spawn replacing the window of the castle. You can use it to get back to the Overworld. 
+
+Now that you defeated the Dark Emperor, it isn't over yet! It's time for the endgame quests! 

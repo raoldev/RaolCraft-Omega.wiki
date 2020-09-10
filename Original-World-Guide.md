@@ -2,7 +2,7 @@ The Original World. Where all the other dimensions came from, including the Over
 
 In the while, the Dark Emperor reigned here, turning it into the shadow of the Overworld.
 
-
+![Original World](https://i.ibb.co/9p1Z3Yq/2019-06-29-16-50-56.png)
 
 The **Original World** is the eighth and last dimension of RaolCraft Omega. The gems associated to it are both **Moonstone** and **Onyx**. 
 

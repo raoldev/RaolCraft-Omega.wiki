@@ -82,7 +82,7 @@ Anyway, what are the rewards for beating this formidable boss? Here are them:
 
 * **32 Dark Diamonds**: they can be used to craft the best tools of the mod and unlock the next harvest tier!
 * The **Seeds of the Light**: to bring the light back to the world
-The **Dark Emperor's Crown**: to show who's boss now
+* The **Dark Emperor's Crown**: to show who's boss now
 * **Historia Imperatoris Obscuri**: the story of the Dark Emperor, written by himself. _Contains a little plot twist_
 * A lot of experience
 

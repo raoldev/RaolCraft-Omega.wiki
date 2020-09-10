@@ -1,4 +1,8 @@
-The **Soil Soul** (also known as Earth Dimension, will soon be renamed to something else since Soul Soil is a block from the Nether Update) is the fourth dimension that can be explored in RaolCraft Omega. 
+The **Soil Soul** (also known as Earth Dimension, will soon be renamed to something else since Soul Soil is a block from the Nether Update) is the fourth dimension that can be explored in RaolCraft Omega.
+
+This is a huge cave-like dimension bound to the element Earth. The gem connected to it js the **Topach**. 
+
+![Soil soul](https://i.ibb.co/LSZL94W/2019-04-13-16-40-57.png)
 
 This place was reduced in this state by an earthquake made by the Dark Emperor to defeat the rebels (the same earthquake that caused the tsunami in the water dimension). Right now, this dimension is only inhabited by undead miners (during the war, some avaricious people realized the potential of the mines here and started collecting precious stones there, until they became zombies for some mysterious events).
 

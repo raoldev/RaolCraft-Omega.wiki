@@ -35,4 +35,4 @@ Wands consume **Mana**. You can find Mana in some structures, you can craft it (
 
 The **Mana Generator** is a block that generates Mana from nothing. It generates Mana at an extremely slow speed, so I recommend making a lot of them.
 
-If you open the Mana Generator's GUI, you can see it has 2 slots: the first slot is where Mana is generated (and since it can hold only 64 Mana I recommend placing an hopper and a chest under the Mana Generator) and the second slot is the Augment Slot. If you place a **Mana Crystal** in this slot, it will speed up the Mana Generator (and the Mana Generator won't be consumed); however, it is a rare item, since it is the drop of one of the last bosses in the mod. 
+If you open the Mana Generator's GUI, you can see it has 2 slots: the first slot is where Mana is generated (and since it can hold only 64 Mana I recommend placing an hopper and a chest under the Mana Generator) and the second slot is the Augment Slot. If you place a **Mana Crystal** in this slot, it will speed up the Mana Generator (and the Mana Crystal won't be consumed); however, it is a rare item, since it is the drop of one of the last bosses in the mod. 

@@ -1,4 +1,5 @@
-The **Magma Forest** (also known as the Fire/Lavic Dimension) is the second dimension that can be explored in RaolCraft Omega. 
+The **Magma Forest** (also known as the Fire/Lavic Dimension) is the second dimension that can be explored in RaolCraft Omega.
+ 
 ![Magma forest ](https://i.ibb.co/q9V4KrW/2019-11-24-22-35-06.png)
 It is a fire-elemental dimension, and the gem connected to it is the **Ruby**.
 

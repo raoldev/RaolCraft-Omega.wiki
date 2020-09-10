@@ -52,7 +52,7 @@ The Ice Ghost is a fast and powerful melee monster that can summon some Ice Slim
 
 When killed he drops a Mana Crystal and a Fragment of Totem of Ice Affinity. And a lot of Snowballs.
 
-The **Mana Crystal** is the trophy item needed to go to the next dimension, but it also has a special use: you can store it in a **Mana Generator** to speed it up a lot. The Mana Crystal won't be consumed and you will be able to get it back whenever you want, it's just stored in a slot. This means that fighting this boss again is useful if you want more Mana faster.
+The **Mana Crystal** is the trophy item needed to go to the [next dimension](https://github.com/raoldev/RaolCraft-Omega/wiki/Flora-Guide), but it also has a special use: you can store it in a **Mana Generator** to speed it up a lot. The Mana Crystal won't be consumed and you will be able to get it back whenever you want, it's just stored in a slot. This means that fighting this boss again is useful if you want more Mana faster.
 
 The Fragments of Totem of Ice Affinity can be combined in the usual way to create a **Totem of Ice Affinity**. This Totem makes you swim faster in Freezing Water and also prevents you from being frozen.
 

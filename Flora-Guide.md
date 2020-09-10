@@ -4,24 +4,24 @@
 
 The gem related to this dimension is the **Peridot**, so you'll need a few of them to get here.
 
-To make the portal, just place some Flora Bricks in the usual way and ignite them using a Flora Scepter. Yes, I got very creative with names here.
+To make the portal, just place some **Flora Bricks** in the usual way and ignite them using a **Flora Scepter**. _Yes, I got very creative with names here._
 
 In the Flora dimension you can find these mobs:
 
-    The Treant, a walking tree that attacks you on melee
-    The Explosive Treant, a Treant that wants to give you hugs, but unfortunately it explodes on contact. It's not its fault.
-    The Dreary Treant, a Treant that spawns in a specific biome
-    The Florazombie, just another Zombie variant
-    The Vegetal Skeleton, a skeleton variant
-    As always, the Enderman
+* **Treant, a walking tree that attacks you on melee
+* **Explosive Treant, a Treant that wants to give you hugs, but unfortunately it explodes on contact. It's not its fault.
+* **Dreary Treant, a Treant that spawns in a specific biome
+* **Florazombie, just another Zombie variant
+* **Vegetal Skeleton, a skeleton variant
+* As always, the Enderman
 
-Treants drop Eternal Berries, which can be eaten to restore some health (without restoring hunger) and also have a few other uses. Unlike Eternal Berries, Undead Berries dropped by Dreary Treants are useless right now.
+Treants drop **Eternal Berries**, which can be eaten to restore some health (without restoring hunger) and also have a few other uses. Unlike Eternal Berries, **Undead Berries** dropped by Dreary Treants are useless right now.
 
-For example, you can use them to craft a Flora Wand, that consumes Mana to create some temporary flytraps that damage non-flora mobs.
+You can use Eternal Berries to craft a **Flora Wand**, that consumes Mana to create some temporary flytraps to damage non-flora mobs.
 
  
 
-You can use some Primal Wood to craft a Mana Infuser. You can right-click an Eternal Berry on it to fill it with the mana-like liquid contained in the berry.
+You can use some Primal Wood to craft a **Mana Infuser**. You can right-click an Eternal Berry on it to fill it with the mana-like liquid contained in the berry.
 
 You can now mana-infuse many items: for example, you can turn the Ancient Iron you found in the Soul Soil into Mana-Infused Iron. You can use as a material of to craft an armor with high enchantability.
 

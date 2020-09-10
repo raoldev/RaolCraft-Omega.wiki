@@ -59,9 +59,9 @@ The Fire Spirit King can be pretty hard to deal with if you leave him alone for 
 
 When killing the Fire Spirit King he will drop some rewards:
 
-* The **Spectral Ruby**: just like the Spectral Sapphire is used for water-related things, the Spectral Ruby is used for fire-related things. It also stays in the crafting grid after using it;
-* A Fragment of Totem of Fire Resistance that can be used to make a **Totem of Fire Resistance**, that (as you can guess by its name) gives you Fire Resistance when held in hand;
-* The **Fire Spirit King's Crown**, an item that can be equipped and is purely aestethic;
-* A few Royal Souls.
+* The **Spectral Ruby**: just like the Spectral Sapphire is used for water-related things, the Spectral Ruby is used for fire-related things. It also stays in the crafting grid after using it
+* A Fragment of Totem of Fire Resistance that can be used to make a **Totem of Fire Resistance**, that (as you can guess by its name) gives you Fire Resistance when held in hand
+* The **Fire Spirit King's Crown**, an item that can be equipped and is purely aestethic
+* A few Royal Souls
 
 Now that you've beaten the Water and Fire Spirit Kings it's time to fight the prime spirit: the Spectral Emperor, who can be found in [his dimension](https://github.com/raoldev/RaolCraft-Omega/wiki/Crystal-Spirits-Ruins-Guide ). 

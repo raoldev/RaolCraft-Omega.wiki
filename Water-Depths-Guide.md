@@ -62,7 +62,7 @@ But it isn't its main use: if you right-click it with a **Charging Wand** in you
 
 ![Water Spirit King](https://i.ibb.co/2K5D5SD/2019-07-11-20-22-17.png)
 
-It'a recommended to summon the Water Spirit King in a place far from your house, unless you plan to turn your garden in a swamp (or already live in one). The fight won't be too hard, though.
+It'a recommended to summon the Water Spirit King in a place far from your house, unless you plan to turn your garden in a swamp (or already live in one). The fight won't be too hard, though (those Golden Apples used in the image won't be needed at all, just wear a Diamond Armor and eat some regular food). 
 
 By killing the Water Spirit King, you'll get a few items:
 
@@ -75,7 +75,7 @@ You can use some Royal Souls to create a **Blessing Wand**. This wand prevents s
 
 If you want, you can also make a **Water Reactor**. It's a multiblock structure that when right-clicked with a Charging Wand in the hand, gives you 32 sponges and summons some Guardians. Here is an image showing how can you build it:
 
-
+![Water Reactor](https://image.ibb.co/g1J83c/Water-Reactor-How-To.png)
 
 What will you do with all these sponges? You can craft some Clear Glass, which is like a chiseled version of the glass.
 

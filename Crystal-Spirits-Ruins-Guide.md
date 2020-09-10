@@ -35,43 +35,33 @@ While fighting him, he will occasionally summon Ghast, Spirits and Vexes. He doe
 
 When killing the Spectral Emperor, you will free his soul and get these drops:
 
-    The Spectral Amethyst, an item that can be used for a few things and stays in the crafting grid when used;
-    A Fragment of Totem of Invisibility. Combine 3 Fragments and you will get a totem that will grant you invisibility when held in hand (obviously);
-    The Spectral Emperor's Crown, that, like the other crowns, is just decorative;
-    A few Royal Souls.
+* **The Spectral Amethyst**, an item that can be used for a few things and stays in the crafting grid when used;
+* A Fragment of **Totem of Invisibility**. Combine 3 Fragments and you will get a totem that will grant you invisibility when held in hand (obviously);
+* **The Spectral Emperor's Crown**, that, like the other crowns, is just decorative;
+A few Royal Souls.
 
-While fighting the Spectral Emperor, he can also drop some Spectral Eyes, that can be used to make a Ghostly Wand.
+While fighting the Spectral Emperor, he can also drop some **Spectral Eyes**, that can be used to make a **Ghostly Wand**.
 
 The Ghostly Wand is a ranged item that consumes Mana. It does little damage to mobs/players, but it can make a Soul Orb (also called Soul Trap) that slows down players and mobs that collide it and explodes after a while. The explosion is very little.
 
  
 
-If you want, you can make an Advanced Brewing Stand, a block that can be used to make some advanced potions.
+If you want, you can make an **Advanced Brewing Stand**, a block that can be used to make some advanced potions.
 
-To use it, fuel it with Spectral Powder. Then put an empty bottle in the potion slot and and ingredient in the ingredient slot. This way you can make a basic potion that can be used to make the proper potions.
+To use it, fuel it with **Spectral Powder**. Then put an empty bottle in the potion slot and and ingredient in the ingredient slot. This way you can make a basic potion that can be used to make the proper potions.
 
 You can use 3 ingredients to make 3 different potions: Amber, Soul Crystal and Mana. Each one of these will give you a different potion, but only one of them is the right one, the others are useless (I won't tell you what is the right one, you'll need to discover it by yourself - and, to be honest, I don't even remember XD).
 
 At the moment you can make these potions (remember to fuel the Advanced Brewing Stand with Spectral Powder and to use the right base potion):
 
-Frog Leg - > Potion of Saturation
+* **Frog Leg** -> Potion of **Saturation**
+* **Glowshroom** -> Potion of **Glowing**
+* **Soul Soil Dust** -> Potion of **Resistance**
 
-Glowshroom - > Potion of Glowing
+You can find most of these materials in the Overworld or in the next dimension, the Soil Soul! 
 
-Soul Soil Dust - > Potion of Resistance
+There is a special weapon hidden in a maze in the Spectral Dimension. It is the **Slowing Stick**, an item that slows down any mob or player hit with it.
 
- 
-
-To find the Frog Leg you'll need to kill some Frogs, that can be found on rivers and swamps (The fact that you need Frogs to make a Potion of Saturation makes sense because in real life Frogs can stay a lot of time without eating. It doesn't make much sense that you need the leg of a frog for making a potion that makes you invulnerable to hunger but I will fix that in an update).
-
-To find the Glowshroom you'll need to go to the Glowshroom Forest, that is a rare biome. Keep in mind that unlike the Mushroom Island, monsters do spawn here! I might describe "bonus" features such as the Glowshroom Forest in a separate topic or in some bonus chapters.
-
-To find the Soul Soil Dust you'll need to go to the Soil Soil Dimension. Luckily for you, this is the next dimension!
-
- 
-
-There is a special weapon hidden in a maze in the Spectral Dimension. It is the Slowing Stick, an item that slows down any mob or player hit with it.
-
-There also is another bonus item hidden in a structure. It's the Trapped Crystal Golem. This item will summon a Crystal Golem that will help you fighting all kinds of Spirits (except the bosses). It can follow you if you hold a Spectral Amethyst in hand.
+There also is another bonus item hidden in a structure. It's the Trapped Crystal Golem. This item will summon a **Crystal Golem** that will help you fighting all kinds of Spirits (except the bosses). It can follow you if you hold a Spectral Amethyst in hand.
 
 Explore all the structures in the Spectral Dimension until you find them :).

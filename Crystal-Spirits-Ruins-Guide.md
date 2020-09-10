@@ -61,7 +61,7 @@ At the moment you can make these potions (remember to fuel the Advanced Brewing 
 * **Terrartle Claw** -> Potion of **Haste**
 * **Soul Soil Dust** -> Potion of **Resistance**
 
-You can find the Frog Leg and the Glowshroom in the Overworld, the Chorus Fruit in the End, the Pyroclaw Seeds in the Magma Forest and the others in the next dimension, the Soil Soul! 
+You can find the Frog Leg and the Glowshroom in the Overworld, the Chorus Fruit in the End, the Pyroclaw Seeds in the Magma Forest and the others in the next dimension, the [Soil Soul](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Soil-Soul-Guide)! 
 
 There is a special weapon hidden in a maze in the Spectral Dimension. It is the **Slowing Stick**, an item that slows down any mob or player hit with it.
 

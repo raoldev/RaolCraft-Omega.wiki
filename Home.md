@@ -22,8 +22,8 @@ You can download it [here](https://www.curseforge.com/minecraft/mc-mods/raolcraf
 * [After the battle](https://github.com/raoldev/RaolCraft-Omega/wiki/After-the-battle)
 
 **Content:**
-* Blocks
-* Items
-* Mobs
-* Dimensions 
-* Overworld Biomes
+* [Blocks](https://github.com/raoldev/RaolCraft-Omega/wiki/Blocks)
+* [Items](https://github.com/raoldev/RaolCraft-Omega/wiki/Items)
+* [Mobs](https://github.com/raoldev/RaolCraft-Omega/wiki/Mobs)
+* [Dimensions](https://github.com/raoldev/RaolCraft-Omega/wiki/Dimensions)
+* [Overworld Biomes](https://github.com/raoldev/RaolCraft-Omega/wiki/Biomes)

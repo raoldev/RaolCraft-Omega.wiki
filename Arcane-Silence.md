@@ -3,5 +3,5 @@
 ## Description
 Players affected by Arcane Silence cannot use Wands.
 
-##Sources
+## Sources
 Arcane Silence can be obtained by being attacked by a Crypcus. A full set of Mana-infused Armor can prevent this. 

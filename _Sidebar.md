@@ -1,4 +1,4 @@
-***RaolCraft Omega***
+**RaolCraft Omega**
 * [Home](https://github.com/raoldev/RaolCraft-Omega/wiki)
 * [Curseforge page](https://www.curseforge.com/minecraft/mc-mods/raolcraft-w)
 

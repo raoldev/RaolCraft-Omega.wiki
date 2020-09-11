@@ -1,3 +1,5 @@
+[Home](https://github.com/raoldev/RaolCraft-Omega/wiki )
+
 **Content**
 * [Blocks](https://github.com/raoldev/RaolCraft-Omega/wiki/Blocks)
 * [Items](https://github.com/raoldev/RaolCraft-Omega/wiki/Items)

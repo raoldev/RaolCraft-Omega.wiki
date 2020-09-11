@@ -27,3 +27,4 @@ You can download it [here](https://www.curseforge.com/minecraft/mc-mods/raolcraf
 * [Mobs](https://github.com/raoldev/RaolCraft-Omega/wiki/Mobs)
 * [Dimensions](https://github.com/raoldev/RaolCraft-Omega/wiki/Dimensions)
 * [Overworld Biomes](https://github.com/raoldev/RaolCraft-Omega/wiki/Biomes)
+* [Effects](https://github.com/raoldev/RaolCraft-Omega/wiki/Effects)

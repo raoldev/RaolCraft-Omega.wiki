@@ -1,4 +1,7 @@
-Mana Overload is an effect added by RaolCraft Omega. It prevents the use of [Superior Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/Superior-Wands) until it wears off.
+**Mana Overload** is an effect added by RaolCraft Omega. It prevents the use of [Superior Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/Superior-Wands) until it wears off.
+
+## Description
+Mana Overload makes Superior Wands unusable for the affected player. 
 
 It cannot be cured using a Milk Bucket. 
 

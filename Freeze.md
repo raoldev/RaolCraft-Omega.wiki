@@ -6,6 +6,7 @@ Frozen creatures are encased in a block of ice and cannot move until the effect 
 If the ice is broken, the effect will immediately be removed but the mob will receive some damage. 
 
 All bosses, Yeti Zombies, Winter Yeti Zombies, Ice Ectoplasms and Snow Chickens are immune to Freeze.
+
 ##Sources
 Freeze can be obtained by being attacked by an Ice Slime. 
 

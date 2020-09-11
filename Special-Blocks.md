@@ -7,3 +7,4 @@
 * [Infernal Furnace](https://github.com/raoldev/RaolCraft-Omega/wiki/Infernal-Furnace)
 * [Mana Generator](https://github.com/raoldev/RaolCraft-Omega/wiki/Mana-Generator)
 * [Pulverizer](https://github.com/raoldev/RaolCraft-Omega/wiki/Pulverizer)
+* [Wand Recreator](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Recreator)

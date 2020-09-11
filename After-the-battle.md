@@ -16,7 +16,7 @@ For example, you can turn the **Dusk Crystals** into **Dawn Crystals**, which ar
 
  
 
-You can use the new materials you've just discovered to craft the **Wand Recreator**, a block used to create new and powerful **Superior Wands**!
+You can use the new materials you've just discovered to craft the [Wand Recreator](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Recreator), a block used to create new and powerful [Superior Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/Superior-Wands)!
 
 To do so, you'll need:
 
@@ -28,4 +28,4 @@ The Superior Wands are arcane artifacts with great powers that disappeared after
 
 There are many types of Runes. Most of them can be found in the ruins of the elemental dimensions, hidden in **Occult Chests**. The Occult Chests can only be opened using a *'Key of the Darkness**, the same used to open the waygate of the Dark Emperor's Castle.
 
-Superior Wands consume a new kind of Mana, **Royal Mana**. They also are so powerful that have a cooldown (an effect called **Mana Overload**) that prevents you from using any Superior Wand for a bit. The cooldown can't be removed by drinking milk.
+Superior Wands consume a new kind of Mana, [Royal Mana](https://github.com/raoldev/RaolCraft-Omega/wiki/Royal-Mana). They also are so powerful that have a cooldown (an effect called [Mana Overload](https://github.com/raoldev/RaolCraft-Omega/wiki/Mana-Overload)) that prevents you from using any Superior Wand for a bit. The cooldown can't be removed by drinking milk.

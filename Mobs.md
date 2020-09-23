@@ -1,5 +1,13 @@
 This is a list of all the mobs added by RaolCraft Omega, sorted by category.
 ### Bosses
+* [Water Spirit King](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Spirit-King)
+* [Fire Spirit King](https://github.com/raoldev/RaolCraft-Omega/wiki/Fire-Spirit-King)
+* [Spectral Emperor](https://github.com/raoldev/RaolCraft-Omega/wiki/Spectral-Emperor)
+* [Terra Beast](https://github.com/raoldev/RaolCraft-Omega/wiki/Terra-Beast)
+* [Ice Ghost](https://github.com/raoldev/RaolCraft-Omega/wiki/Ice-Ghost)
+* [Flora Golem](https://github.com/raoldev/RaolCraft-Omega/wiki/Flora-Golem)
+* [Sky Magician](https://github.com/raoldev/RaolCraft-Omega/wiki/Sky-Magician)
+* [Dark Emperor](https://github.com/raoldev/RaolCraft-Omega/wiki/Dark-Emperor)
 
 ### Mini-Bosses
 

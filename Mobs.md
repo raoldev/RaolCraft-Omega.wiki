@@ -1,3 +1,4 @@
+![Mobs](https://i.ibb.co/k3h3Qtk/mobs.png)
 This is a list of all the mobs added by RaolCraft Omega, sorted by category.
 ### Bosses
 * [Water Spirit King](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Spirit-King)

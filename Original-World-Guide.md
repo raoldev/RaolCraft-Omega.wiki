@@ -68,7 +68,9 @@ You should look for the throne room, where you can fight the Dark Emperor. Once 
 
 There is no Dark Emperor here. And the reason is it was confined in another space to prevent more destruction. He's still alive though, and the Original World will stay in this condition until someone will defeat him.
 
-You can see that near to the window there are some blocks which seem to be waiting for someone to perform a **ritual**. The ritual for summoning the Dark Emperor back. Now, place the **Altars of the Light** on top of the glass blocks, then put the **elemental items** (the Spectral Sapphire, etc.) on them by right-clicking the Altars. If you don't know where to place the elemental rewards, you can look at the blocks under the glass, at the direction they are facing or the RaolCraft thumbail.
+You can see that near to the window there are some blocks which seem to be waiting for someone to perform a **ritual**. The ritual for summoning the Dark Emperor back. Now, place the **Altars of the Light** on top of the glass blocks, then put the **elemental items** (the Spectral Sapphire, etc.) on them by right-clicking the Altars. If you don't know where to place the elemental rewards, you can look at the blocks under the glass, at the direction they are facing, the RaolCraft thumbail or this image:
+
+![Dark ritual](https://i.ibb.co/RBZjMJp/2019-06-24-22-48-56.png)
 
 Now, right-click the block at the center with the **Key of the Light** to start the fight.
 

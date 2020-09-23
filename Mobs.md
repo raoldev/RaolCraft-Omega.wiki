@@ -1,6 +1,6 @@
 ![Mobs](https://i.ibb.co/k3h3Qtk/mobs.png)
 This is a list of all the mobs added by RaolCraft Omega, sorted by category.
-### Bosses
+### Main Bosses
 * [Water Spirit King](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Spirit-King)
 * [Fire Spirit King](https://github.com/raoldev/RaolCraft-Omega/wiki/Fire-Spirit-King)
 * [Spectral Emperor](https://github.com/raoldev/RaolCraft-Omega/wiki/Spectral-Emperor)

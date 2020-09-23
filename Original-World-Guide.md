@@ -12,9 +12,15 @@ So, now, build a portal of-
 
 Wait, now it's different. You fought all those bosses for a reason. The Original World is well separated from the other dimensions and only the worthy who managed to travel between all the realms the Original World was split into and defeated their bosses are allowed to access. That's why there are no Endermen here.
 
+![Origin Altar](https://i.ibb.co/3NqTYK3/2019-05-30-19-42-42.png)
+
 Anyway, to go here, craft an **Altar of the Origin** and place it. Open its GUI and insert there a gem for each color. Now make sure there is a lot of space in front of the Altar, then charge it using a Charging Wand.
 
+![Origin Gems](https://i.ibb.co/dMg8qTZ/2019-05-30-19-42-36.png)
+
 This way you will get the portal structure. Don't try to destroy it, because the blocks won't drop. To light the portal, use a **Key of the Light**.
+
+![Origin Portal](https://i.ibb.co/nzMt9nZ/2019-05-30-19-42-47.png)
 
 You can finally go to the Original World. Take with you the Key of the Light, because you'll need it later.
 

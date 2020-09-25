@@ -13,7 +13,7 @@ This dimension is a cave made of Earthstone, where **Ancient Iron**, **Megadiamo
 These mobs spawn here:
 
 * **Terrartle**, a mob that can dig little tunnels through the Earthstone and drops its claws;
-* **Skelesect**, a melee undead mob;
+* **Skelesect**, a neutral undead mob;
 * **Geomancer**, a wizard that can use telekinesis on nearby Earthstone;
 * **Zombie of the Soul Soil**, just a regular boring zombie with a pickaxe;
 * Enderman

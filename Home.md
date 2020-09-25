@@ -14,7 +14,7 @@ You can download it [here](https://www.curseforge.com/minecraft/mc-mods/raolcraf
 * [Water Depths Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Depths)
 * [Magma Forest Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Magma-Forest-Guide)
 * [Eidolon Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Crystal-Spirits-Ruins-Guide)
-* [Soil Soul Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Soil-Soul-Guide)
+* [Soil Soul Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Soil-Soul-Guide)
 * [Eternal Cold Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Eternal-Cold-Guide)
 * [Flora Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Flora-Guide)
 * [Celestial Ruins Guide](https://github.com/raoldev/RaolCraft-Omega/wiki/Celestial-Ruins)

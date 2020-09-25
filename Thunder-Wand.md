@@ -1,0 +1,1 @@
+The **Thunder Wand** is a [Superior Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Superior-Wands) which consumes [Royal Mana](https://github.com/raoldev/RaolCraft-Omega/wiki/Royal-Mana) to strike lightnings. 

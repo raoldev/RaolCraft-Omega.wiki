@@ -24,6 +24,7 @@ This is a list of all the mobs added by RaolCraft Omega, sorted by category.
 * [Yeti Zombie](https://github.com/raoldev/RaolCraft-Omega/wiki/Yeti-Zombie)
 
 ### Passive
+* [Frog](https://github.com/raoldev/RaolCraft-Omega/wiki/Frog)
 * [Glowshmoo](https://github.com/raoldev/RaolCraft-Omega/wiki/Glowshmoo)
 * [Poisonous Cow](https://github.com/raoldev/RaolCraft-Omega/wiki/Poison-Cow)
 * [Snow Chicken](https://github.com/raoldev/RaolCraft-Omega/wiki/Snow-Chicken)

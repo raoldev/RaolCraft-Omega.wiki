@@ -37,16 +37,16 @@ The **Freezing Machine** can be used to freeze things, however it consumes **Ice
 
 Do you remember the Essence Pot? Well, go to that old dusty room where you placed it, fill it with Sprout Amber as usual then right-click it with a Glacial Metal Ingot in hand. You will get 2 Ice Essences.
 
-Anyway, the Freezing Machine can be used to do a few things (including turning the Glacial Metal Ore which was already smelt into a fresh new Glacial Metal Ore ready to be smelt twice. I don't know why would you do this actually), but its most important uses probably are turning Ice into Packed Ice and a Basic Wand into an **Ice Wand**. It also makes **Heatfish** edible with no bad side effects.
+Anyway, the Freezing Machine can be used to do a few things (including turning the Glacial Metal Ore which was already smelt into a fresh new Glacial Metal Ore ready to be smelt twice. I don't know why would you do this actually), but its most important uses probably are turning Ice into Packed Ice and a Basic Wand into an **Frozen Wand**. It also makes **Heatfish** edible with no bad side effects.
 
 It can also be used to freeze Water Essence. Doing so will still consume an Ice Essence, but you will get 2 of them as result (so basically you can turn Water Essences into Ice Essences if you have at least one Ice Essence).
 
-The Ice Wand can be used to place some Ice (tell me if you find anything useful with this feature XD) or to summon the boss of this dimension, the **Ice Ghost**.
+The Frozen Wand can be used to place some Ice (tell me if you find anything useful with this feature XD) or to summon the boss of this dimension, the **Ice Ghost**.
 
  
 
 
-To summon him, you'll have to craft a Ice Altar using some Frozen Stars, place it on 2 Ice Bricks (not the Frostbricks, but the Ice Bricks) and right-click it with an Ice Wand in hand.
+To summon him, you'll have to craft a Ice Altar using some Frozen Stars, place it on 2 Ice Bricks (not the Frostbricks, but the Ice Bricks) and right-click it with a Frozen Wand in hand.
 
 The Ice Ghost is a fast and powerful melee monster that can summon some Ice Slimes to freeze you. This combination of powers probably is a bit too devastating, so it will be nerfed in the future. 
 

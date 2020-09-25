@@ -12,3 +12,5 @@ _But none of this is actually true._
 _The Dark Emperor was the legitimate monarch of the [Original World](https://github.com/raoldev/RaolCraft-Omega/wiki/Original-World). During his reign, the world was florid and peaceful. Even though it was a monarchy, the citizens had the rights they deserved and poverty was non-existent. There was space for progress and there were many specialised schools of magic, whose students mastered the secrets of the arcane._
 
 _There was only one defect in that world: it was colorless. Everything was in a greyscale, and people were not even aware of what colors where. They simply thought of the world as they saw it._
+
+_However, one day, one of the many students of magic found an ancient book about flowers. It listed each species of flowers, describing their shape, scent and color. Questioning himself what the world "color" meant, he did further researches until he saw it occurring more and more often in ancient texts._

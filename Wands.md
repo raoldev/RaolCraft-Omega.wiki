@@ -2,4 +2,11 @@
 
 This is a list of all the Wands added by RaolCraft Omega. For a guide, check [this](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands) article.
 
-For a list of all Superior Wands instead, check [this](https://github.com/raoldev/RaolCraft-Omega/wiki/Superior-Wands). 
+For a list of all Superior Wands instead, check [this](https://github.com/raoldev/RaolCraft-Omega/wiki/Superior-Wands).
+
+* [Basic Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Basic)
+* [Charging Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Charging)
+* [Water Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Water)
+* [Lavic Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Lava)
+* [Spectral Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Spirit)
+* [Earth Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Earth)

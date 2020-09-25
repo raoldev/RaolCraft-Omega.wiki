@@ -15,4 +15,7 @@ For a list of all Superior Wands instead, check [this](https://github.com/raolde
 * [Sky Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Sky)
 * [Light Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Light)
 * [Obscure Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Dark)
-* [Poisonous Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Poison)
+* [Poisonous Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Poison)
+* [Spider Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Spider)
+* [Blessing Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Blessing)
+* [Ghostly Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Ghostly)

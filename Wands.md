@@ -6,6 +6,8 @@ For a list of all Superior Wands instead, check [this](https://github.com/raolde
 
 * [Basic Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Basic)
 * [Charging Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Charging)
+* [Ender Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Ender)
+* [Healing Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Heal)
 * [Water Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Water)
 * [Lavic Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Lava)
 * [Spectral Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Spirit)
@@ -19,3 +21,6 @@ For a list of all Superior Wands instead, check [this](https://github.com/raolde
 * [Spider Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Spider)
 * [Blessing Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Blessing)
 * [Ghostly Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Ghostly)
+* [Tetraelemental Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Tetraelemental)
+* [Nightmare Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Nightmare)
+* [Illusion Wand](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Illusion)

@@ -1,4 +1,4 @@
-**Wands** are tools that help players in a lot of ways - by teleporting them, making them levitate, covering them with stone, making them stronger, etc. Most Wands consume Mana when used. All the Wands listed here consume **Mana**, unless specified otherwise.
+* [Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/Wands) are tools that help players in a lot of ways - by teleporting them, making them levitate, covering them with stone, making them stronger, etc. Most Wands consume Mana when used. All the Wands listed here consume **Mana**, unless specified otherwise.
 
 The **Basic Wand** is used for crafting all the other Wands, and can be crafted by surrounding a Cave Root with Amber. The **Cave Root** can only be found when mining in the surface, while the **Amber** is very common but can only be found in very little groups. There are 6 varieties of Cave Roots (one for each type of wood), but it doesn't matter which one do you use to craft the Wand.
 

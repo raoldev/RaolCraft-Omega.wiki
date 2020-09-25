@@ -14,3 +14,7 @@ _The Dark Emperor was the legitimate monarch of the [Original World](https://git
 _There was only one defect in that world: it was colorless. Everything was in a greyscale, and people were not even aware of what colors where. They simply thought of the world as they saw it._
 
 _However, one day, one of the many students of magic found an ancient book about flowers. It listed each species of flowers, describing their shape, scent and color. Questioning himself what the world "color" meant, he did further researches until he saw it occurring more and more often in ancient texts._
+
+_He read about elements and the nature of light until he ultimately read a tome describing an ancient event which was the cause of the disappearence of colors. It told about a mage who sacrificed himself and all the colors to defeat an evil force._
+
+_The student realised the objects were still inherently able to reflect and absorb light in the same way as before, but the world was surrounded by a powerful spell which absorbed all wavelengths of light and replaced them with white light, at the cost of consuming all elemental magic._

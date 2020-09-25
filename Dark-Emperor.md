@@ -4,5 +4,4 @@ The **Dark Emperor** is the main villain and last boss of RaolCraft Omega.
 _WARNING: THIS SECTION MAY CONTAIN SPOILERS!_
 
 _Many lies have been told about the Dark Emperor.
-
 _

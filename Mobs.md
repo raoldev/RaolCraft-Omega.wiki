@@ -11,9 +11,15 @@ This is a list of all the mobs added by RaolCraft Omega, sorted by category.
 * [Dark Emperor](https://github.com/raoldev/RaolCraft-Omega/wiki/Dark-Emperor)
 
 ### Mini-Bosses
+* [Poisonous Pumpkinzombie](https://github.com/raoldev/RaolCraft-Omega/wiki/Poison-Pumpkinzombie)
+* [Nightmare of the Pumpkinzombie](https://github.com/raoldev/RaolCraft-Omega/wiki/Nightmare-Pumpkinzombie)
 
 ### Aggressive
 
 ### Neutral
+* [Skelesect](https://github.com/raoldev/RaolCraft-Omega/wiki/Skelesect)
+* [Werewolf Fox](https://github.com/raoldev/RaolCraft-Omega/wiki/Werewolf-Fox)
+* [Winter Yeti Zombie](https://github.com/raoldev/RaolCraft-Omega/wiki/Yeti-Zombie-Winter)
+* [Yeti Zombie](https://github.com/raoldev/RaolCraft-Omega/wiki/Yeti-Zombie)
 
 ### Passive

@@ -1,10 +1,14 @@
 The **Dark Emperor** is the main villain and last boss of RaolCraft Omega.
 
 ## Lore
-_WARNING: THIS SECTION MAY CONTAIN SPOILERS!_
+**WARNING: THIS SECTION MAY CONTAIN SPOILERS!**
 
 _Many lies have been told about the Dark Emperor._
 
 _It is said he is a prisoner who rebelled to the [actual Emperor](https://github.com/raoldev/RaolCraft-Omega/wiki/Spectral-Emperor), invaded his land and claimed the throne. It is usually spoken that he did this to bring the world back to its original state, so he could rule the Chaos and finally master all the arts of forbidden magic._ 
 
 _But none of this is actually true._
+
+_The Dark Emperor was the legitimate monarch of the [Original World](https://github.com/raoldev/RaolCraft-Omega/wiki/Original-World). During his reign, the world was florid and peaceful. Even though it was a monarchy, the citizens had the rights they deserved and poverty was non-existent. There was space for progress and there were many specialised schools of magic, whose students mastered the secrets of the arcane._
+
+_There was only one defect in that world: it was colorless. Everything was in a greyscale, and people were not even aware of what colors where. They simply thought of the world as they saw it._

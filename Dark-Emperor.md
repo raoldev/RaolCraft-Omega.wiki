@@ -2,7 +2,7 @@ The **Dark Emperor** is the main villain and last boss of RaolCraft Omega.
 
 ## Spawning 
 
-The Dark Emperor can be summoned by following a specific ritual in his castle in the Original World. 
+The Dark Emperor can be summoned by following a specific ritual in his castle in the [Original World](https://github.com/raoldev/RaolCraft-Omega/wiki/Original-World). 
 
 Place 7 Altars of Light each holding one of the elemental trophies (each in a specific position), then use the Key of Light in the center to summon the Emperor. 
 
@@ -29,7 +29,7 @@ _It is said he is a prisoner who rebelled to the [actual Emperor](https://github
 
 _But none of this is actually true._
 
-_The Dark Emperor was the legitimate monarch of the [Original World](https://github.com/raoldev/RaolCraft-Omega/wiki/Original-World). During his reign, the world was florid and peaceful. Even though it was a monarchy, the citizens had the rights they deserved and poverty was non-existent. There was space for progress and there were many specialised schools of magic, whose students mastered the secrets of the arcane._
+_The Dark Emperor was the legitimate monarch of the Original World. During his reign, the world was florid and peaceful. Even though it was a monarchy, the citizens had the rights they deserved and poverty was non-existent. There was space for progress and there were many specialised schools of magic, whose students mastered the secrets of the arcane._
 
 _There was only one defect in that world: it was colorless. Everything was in a greyscale, and people were not even aware of what colors where. They simply thought of the world as they saw it._
 

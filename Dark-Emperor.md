@@ -12,6 +12,8 @@ Place 7 Altars of Light each holding one of the elemental trophies (each in a sp
 
 The Dark Emperor is a powerful enemy with 1000 health and many abilities. 
 
+He can attack from the distance, fly, heal, summon allies, gain random buffs, turn the floor into lava, place deadly flytraps and more. 
+
 ## Lore
 **WARNING: THIS SECTION MAY CONTAIN SPOILERS!**
 

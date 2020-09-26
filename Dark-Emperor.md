@@ -14,7 +14,7 @@ The Dark Emperor is a powerful enemy with 1000 health and many abilities.
 
 He can attack from the distance, fly, heal, summon allies, gain random buffs (including invisibility), turn the floor into lava, place deadly flytraps and more. 
 
-Once defeated, a "death" (not really, you can summon him again later) animation will begin where he will be purified from the dark magic and slowly drop 32 Dark Diamonds.
+When defeated, a "death" (not really, you can summon him again later) animation will begin where he will be purified from the dark magic and slowly drop 32 Dark Diamonds.
 
 Once the animation is complete, he will also drop the Historia Imperatoris Obscuri, his Crown, some Seeds of Light and a lot of XP. 
 

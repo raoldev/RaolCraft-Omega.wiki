@@ -1,5 +1,9 @@
 The **Dark Emperor** is the main villain and last boss of RaolCraft Omega.
 
+## Spawning 
+
+The Dark Emperor can be summoned following a specific ritual in his castle in the Original World. 
+
 ## Lore
 **WARNING: THIS SECTION MAY CONTAIN SPOILERS!**
 

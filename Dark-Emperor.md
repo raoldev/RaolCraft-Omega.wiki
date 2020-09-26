@@ -4,9 +4,13 @@ The **Dark Emperor** is the main villain and last boss of RaolCraft Omega.
 
 The Dark Emperor can be summoned by following a specific ritual in his castle in the Original World. 
 
-Place 7 Altars of Light each holding one of the elemental trophies, then use the Key of Light in the center to summon the Emperor. 
+Place 7 Altars of Light each holding one of the elemental trophies (each in a specific position), then use the Key of Light in the center to summon the Emperor. 
 
 ![Ritual](https://camo.githubusercontent.com/f2fd51d8b9fdb6055970d8ca597828f17609390d/68747470733a2f2f692e6962622e636f2f52425a6a4d4a702f323031392d30362d32342d32322d34382d35362e706e67)
+
+## Description 
+
+The Dark Emperor is a powerful enemy with 1000 health and many abilities. 
 
 ## Lore
 **WARNING: THIS SECTION MAY CONTAIN SPOILERS!**

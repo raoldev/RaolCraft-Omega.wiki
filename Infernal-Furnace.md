@@ -9,4 +9,5 @@ The Infernal Furnace can be crated using 8 Hot Netherrack in a furnace-like shap
 The Infernal Furnace consumes [Hot Coal](https://github.com/raoldev/RaolCraft-Omega/wiki/Hot-Coal) to perform these recipes:
 * Lavic Ore -> Lavic Ingot
 * Glacial Metal Ore -> Glacial Metal Ingot
-* Frozen Fossil -> (random loot) 
+* Frozen Fossil -> (random loot)
+* Obsidian (+bucket in output slot) -> lava bucket (only in 1.14.4+)

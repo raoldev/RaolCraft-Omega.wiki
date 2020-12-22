@@ -32,7 +32,7 @@ Here are the basic alloys:
 * **Brass** (1 copper dust + 1 zinc dust): it has very few uses right now. One of these uses is the Recycler.
 
  
-Now that you know some alloys you can finally create your first [Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands) and embark on your adventure to the [Water Depths](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Depths-Guide)! 
+Now that you know some alloys you can finally create your first [Wands](https://github.com/raoldev/RaolCraft-Omega/wiki/The-Wands) and embark on your adventure to the [Water Depths](https://github.com/raoldev/RaolCraft-Omega/wiki/Atlantis-Guide)! 
  
 
 ***
@@ -55,7 +55,7 @@ If you haven't had a diamond armor yet, you can craft a **Lead Armor**, which is
 
  
 
-If you want to know your coordinates without having to use F3, you can craft some **coordinates indicators**! They are crafted just like clocks or compasses, but by using copper, tin and bronze instead of iron and gold.
+If you want to know your coordinates without having to use F3, you can craft some **coordinates indicators**! They are crafted just like clocks or compasses, but by using copper, tin and bronze instead of iron and gold. There also is a direction indicator crafted using Silver (1.14.4+ only). 
 
  
 

@@ -4,6 +4,7 @@ This is a list of all blocks with a special function.
 * [Clothes Machine](https://github.com/raoldev/RaolCraft-Omega/wiki/Clothes-Machine)
 * [Gravestone](https://github.com/raoldev/RaolCraft-Omega/wiki/Gravestone)
 * [Infernal Furnace](https://github.com/raoldev/RaolCraft-Omega/wiki/Infernal-Furnace)
+* [Luminous Table](https://github.com/raoldev/RaolCraft-Omega/wiki/Luminous-Table)
 * [Mana Generator](https://github.com/raoldev/RaolCraft-Omega/wiki/Mana-Generator)
 * [Pulverizer](https://github.com/raoldev/RaolCraft-Omega/wiki/Pulverizer)
 * [Wand Recreator](https://github.com/raoldev/RaolCraft-Omega/wiki/Wand-Recreator)

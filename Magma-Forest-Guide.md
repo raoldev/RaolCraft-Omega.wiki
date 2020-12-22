@@ -7,7 +7,7 @@ It is a fire-elemental dimension, and the gem connected to it is the **Ruby**.
 Before the war, this place was the most lively forest of the Original World. It unfortunately also was the first place to get destroyed by the Dark Emperor. He burnt it and nobody could stop the fire. When the world was divided into dimensions, this forest became the fire-elemental dimension. It is said that the fire never stopped burning and still grieves this place.
 
  
-To access this dimension, you'll have to complete the [Water Depths](https://github.com/raoldev/RaolCraft-Omega/wiki/Water-Depths-Guide) first. 
+To access this dimension, you'll have to complete [Atlantis](https://github.com/raoldev/RaolCraft-Omega/wiki/Atlantis-Guide) first. 
 
 Similarly to how you did for going to the Water Depths, you can fill an **Essence Pot* with Sprout Amber, then right-click with a **Lava Bucket** to get 8 **Fire Essences**. 
 
@@ -64,4 +64,4 @@ When killing the Fire Spirit King he will drop some rewards:
 * The **Fire Spirit King's Crown**, an item that can be equipped and is purely aestethic
 * A few Royal Souls
 
-Now that you've beaten the Water and Fire Spirit Kings it's time to fight the prime spirit: the Spectral Emperor, who can be found in [his dimension](https://github.com/raoldev/RaolCraft-Omega/wiki/Crystal-Spirits-Ruins-Guide ). 
+Now that you've beaten the Water and Fire Spirit Kings it's time to fight the prime spirit: the Spectral Emperor, who can be found in [his dimension](https://github.com/raoldev/RaolCraft-Omega/wiki/Eidolon-Guide ). 

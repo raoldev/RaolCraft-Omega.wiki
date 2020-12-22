@@ -8,6 +8,19 @@ When blessing an item, it will lose all enchantments but keep durability (which 
 
 Right now, only Dark Diamond Swords can be blessed.
 
-##History
+## Blessings
+
+* Sapphire -
+* Ruby - 
+* Amethyst - 
+* Topaz - 
+* Turquoise - 
+* Opal - 
+* Moonstone - 
+* Onyx - 
+* Garnet - 
+
+
+## History
 
 * 3.0 snapshot 1: added 

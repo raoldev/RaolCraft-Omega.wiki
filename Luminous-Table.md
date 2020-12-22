@@ -11,14 +11,15 @@ Right now, only Dark Diamond Swords can be blessed.
 ## Blessings
 
 * Sapphire -
-* Ruby - 
-* Amethyst - 
-* Topaz - 
-* Turquoise - 
-* Opal - 
+* Ruby - more damage, burns the target
+* Amethyst - swaps position with the target
+* Topaz - stuns the target and traps it with sand
+* Turquoise - freezes the target
+* Peridot - 
+* Opal - makes target levitate
 * Moonstone - 
-* Onyx - 
-* Garnet - 
+* Onyx - creates orb which weakens and withers the nearest mob and slows down who collides it
+* Garnet - poisons the target
 
 
 ## History

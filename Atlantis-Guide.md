@@ -1,4 +1,4 @@
-The **Water Depths** (also known as the Water Dimension) is the first dimension you can explore in RaolCraft Omega. 
+**Atlantis** (also known as the Water Depths or the Water Dimension in older versions) is the first dimension you can explore in RaolCraft Omega. 
 
 ![Water depths](https://i.ibb.co/pJKBk3g/2019-04-13-16-36-10.png)
 
